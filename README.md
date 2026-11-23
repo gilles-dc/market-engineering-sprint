@@ -22,12 +22,13 @@ Then start a new session and type `/mes:onboarding`.
 
 **Codex**
 
+In the ChatGPT desktop app, switch to Codex, choose your folder and send:
+
 ```
-$skill-installer install https://github.com/gilles-dc/market-engineering-sprint/tree/main/dist/mes/vest-ventures/mes-onboarding
-$skill-installer install https://github.com/gilles-dc/market-engineering-sprint/tree/main/dist/mes/vest-ventures/mes-icp
+Install these two skills: https://github.com/gilles-dc/market-engineering-sprint
 ```
 
-Then restart Codex and type `$mes-onboarding`.
+Then type `Run mes-onboarding`.
 
 **Claude.ai, ChatGPT and other chat apps**
 
