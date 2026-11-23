@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ICP · __STARTUP__</title>
+<link rel="stylesheet" href="__FONTS__">
+<style>
+:root{__TOKENS__}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 var(--font-body)}
+.wrap{max-width:1180px;margin:0 auto;padding:24px 28px 0}
+.hd{font-family:var(--font-head)}
+.cap{font-family:var(--font-head);font-weight:var(--cap-weight);font-size:12px;letter-spacing:var(--cap-track);text-transform:uppercase}
+
+.brand{font-family:var(--font-head);font-weight:700;font-size:15px;letter-spacing:.04em;color:var(--brand);margin-bottom:18px;display:flex;gap:10px;align-items:baseline}
+.brand span{font-weight:400;color:var(--mute);letter-spacing:0}
+
+.stepper{display:flex;align-items:center;margin-bottom:34px}
+.stepper .now{font-family:var(--font-head);font-weight:var(--cap-weight);font-size:13px;letter-spacing:var(--cap-track);color:var(--now-ink);background:var(--now-bg);padding:var(--now-pad);border-radius:var(--r-s);margin-right:22px;white-space:nowrap}
+.node{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);white-space:nowrap}
+.node i{width:11px;height:11px;border-radius:50%;border:2px solid var(--line);background:var(--bg);flex:none}
+.node.done{color:var(--ink)}
+.node.done i{background:var(--ink);border-color:var(--ink)}
+.node.on{color:var(--ink);font-weight:700}
+.node.on i{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.node.go{cursor:pointer}
+.node.go:hover span{text-decoration:underline}
+.sbar{flex:1;height:2px;background:var(--line);min-width:10px;margin:0 8px}
+.sbar.done{background:var(--ink)}
+
+.eyebrow{color:var(--mute);margin:0 0 10px}
+h1{font-family:var(--font-head);font-weight:var(--head-weight);font-size:40px;line-height:1.12;letter-spacing:-.01em;color:var(--ink);margin:0 0 6px}
+.sub{font-size:18px;color:var(--soft);margin:0 0 8px}
+
+.sec{display:flex;align-items:center;gap:12px;margin:38px 0 14px}
+.sec b{flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--ink);font-family:var(--font-head);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.sec span{color:var(--ink);font-size:13px}
+.sec i{flex:1;height:1px;background:var(--line)}
+.sec button{font:inherit;font-size:13px;color:var(--soft);background:none;border:none;text-decoration:underline;cursor:pointer;padding:0}
+
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:16px}
+.stmt{background:var(--card);border:1.5px solid var(--line);border-top:5px solid var(--ink);border-radius:var(--r-s) var(--r-s) var(--r-l) var(--r-l);padding:18px 24px 22px}
+.stmt .cap{color:var(--mute)}
+.stmt p{font-family:var(--font-head);font-weight:var(--head-weight);font-size:23px;line-height:1.28;color:var(--ink);margin:8px 0 0}
+
+.map{background:var(--panel);border-radius:var(--r-l);padding:20px 24px 14px}
+.map svg{display:block;width:100%;height:auto;font-family:var(--font-body)}
+.legend{display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:var(--soft);margin:0 0 6px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend u{width:14px;height:14px;border-radius:50%;display:inline-block}
+.ax{stroke:var(--ink);stroke-width:1.5}
+.gridl{stroke:var(--mute);stroke-width:1;stroke-dasharray:4 6}
+.t-axis{fill:var(--ink);font-size:14px;font-weight:700}
+.t-tick{fill:var(--soft);font-size:13.5px}
+.t-cap{fill:var(--mute);font-size:12.5px}
+.t-name{fill:var(--ink);font-size:13px;font-weight:600}
+.dot{cursor:pointer}
+.dot .c{fill:var(--badge-bg)}
+.dot .l{fill:var(--badge-ink);font-size:17px;font-weight:700}
+.dot.pick .c{fill:var(--accent)}
+.dot.pick .l{fill:var(--accent-ink)}
+.dot .ring{fill:none;stroke:var(--accent);stroke-width:1.5}
+.dot.hollow .c{fill:var(--panel);stroke:var(--ink);stroke-width:1.5;stroke-dasharray:3 3}
+.dot.hollow .l{fill:var(--ink)}
+
+.side{border:1.5px solid var(--line);border-radius:var(--r-l);padding:18px 22px;background:var(--card);display:flex;flex-direction:column;gap:6px}
+.side.pick{border:2.5px solid var(--accent)}
+.side .cap{color:var(--mute)}
+.side.pick .cap{color:var(--accent-strong)}
+.side h2{font-family:var(--font-head);font-size:21px;line-height:1.2;font-weight:var(--head-weight);margin:0;color:var(--ink);display:flex;gap:10px;align-items:center}
+.side p{margin:0;font-size:14.5px;color:var(--soft)}
+.pickbox{margin-top:16px;background:var(--accent-soft);border-radius:var(--r-l);padding:18px 22px;display:flex;gap:16px;align-items:flex-start}
+.pickbox .cap{color:var(--accent-strong)}
+.pickbox p{margin:4px 0 0;font-size:17px;color:var(--ink)}
+.note{font-size:14.5px;color:var(--soft);margin:14px 0 0}
+.note b,.pickbox p b{color:var(--ink);font-weight:700}
+
+.badge{flex:none;width:34px;height:34px;border-radius:var(--r-m);background:var(--badge-bg);color:var(--badge-ink);font-family:var(--font-head);font-weight:700;font-size:17px;display:inline-flex;align-items:center;justify-content:center}
+.badge.pick{background:var(--accent);color:var(--accent-ink)}
+
+.ghead{margin:22px 0 10px;color:var(--mute)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));align-items:start}
+.grid.small{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.grid.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.grid.boxes{gap:16px;align-items:stretch}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:var(--r-l);min-width:0}
+.card:hover{border-color:var(--ink)}
+.card.pick{border:2.5px solid var(--accent)}
+.card.flash{box-shadow:0 0 0 5px var(--accent-soft)}
+summary{list-style:none;cursor:pointer;padding:16px 18px 14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 12px;align-items:start}
+summary::-webkit-details-marker{display:none}
+.title{font-family:var(--font-head);font-weight:var(--head-weight);font-size:17.5px;line-height:1.25;color:var(--ink)}
+.small .title{font-size:16px}
+.meta{font-size:13.5px;color:var(--soft);margin-top:4px;line-height:1.45}
+.meta .prod{font-weight:700;color:var(--ink)}
+.row2{grid-column:2;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.tag{font-size:12px;font-weight:600;padding:3px 10px;border-radius:var(--r-pill);white-space:nowrap}
+.tag.pay{background:var(--ok-soft);color:var(--ok)}
+.tag.none{background:var(--panel);color:var(--soft)}
+.tag.mine{background:var(--accent-soft);color:var(--accent-strong)}
+.more{font-size:12.5px;color:var(--mute)}
+.more::after{content:"Details +"}
+details[open] .more::after{content:"Close –"}
+dl{margin:0;padding:2px 18px 18px 64px;display:grid;grid-template-columns:74px minmax(0,1fr);gap:8px 12px;font-size:14px;line-height:1.45}
+.small dl{padding-left:18px}
+dt{color:var(--mute);font-weight:600;font-size:12.5px;padding-top:1px}
+dd{margin:0;color:var(--text)}
+dt.pro{color:var(--ok)}
+dt.con{color:var(--accent-strong)}
+
+.target{display:flex;gap:14px;align-items:flex-start;background:var(--panel);border-radius:var(--r-l);padding:16px 20px;margin:18px 0}
+.target .cap{color:var(--mute)}
+.target p{margin:3px 0 0;font-size:15.5px;color:var(--ink)}
+.box{background:var(--card);border:1.5px solid var(--line);border-top:5px solid var(--ink);border-radius:var(--r-s) var(--r-s) var(--r-l) var(--r-l);padding:18px 24px 20px;min-width:0}
+.box .cap{color:var(--ink);font-size:13px}
+.box ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:10px}
+.box li{position:relative;padding-left:18px;font-size:15.5px;line-height:1.5;color:var(--text)}
+.box li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--ink)}
+body[data-bullet="underscore"] .box li::before{content:"_";top:-.12em;width:auto;height:auto;border-radius:0;background:none;color:var(--accent);font-weight:700}
+.box li.num{padding-left:28px}
+.box li.num::before,body[data-bullet="underscore"] .box li.num::before{content:attr(data-n);top:.12em;width:19px;height:19px;border-radius:50%;background:var(--badge-bg);color:var(--badge-ink);font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center}
+
+.needs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:16px}
+.need{background:var(--card);border:1.5px solid var(--line);border-radius:var(--r-l);padding:22px 24px;display:flex;gap:16px;align-items:flex-start}
+.need .badge{width:40px;height:40px;font-size:19px}
+.need h2{font-family:var(--font-head);font-weight:var(--head-weight);font-size:23px;line-height:1.2;margin:0;color:var(--ink)}
+.need p{margin:4px 0 0;font-size:15.5px;color:var(--soft)}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0;background:var(--panel);border-radius:var(--r-l);overflow:hidden}
+.flow div{padding:18px 22px;display:flex;gap:12px;align-items:flex-start;border-left:1px solid var(--line)}
+.flow div:first-child{border-left:none}
+.flow b{flex:none;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--ink);color:var(--ink);font-family:var(--font-head);font-size:12.5px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.flow p{margin:1px 0 0;font-size:15px;color:var(--text)}
+.read{font-size:16px;color:var(--text);margin:0}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:12px}
+.fld{background:var(--card);border:1.5px solid var(--line);border-radius:var(--r-l);padding:16px 20px;min-width:0}
+.fld .cap{color:var(--mute)}
+.fld p{margin:6px 0 0;font-size:15px;color:var(--text)}
+.fld.open{border-style:dashed;border-color:var(--accent)}
+.fld.open .cap{color:var(--accent-strong)}
+.full{display:grid;gap:10px}
+.fl{display:grid;grid-template-columns:118px minmax(0,1fr);gap:20px;align-items:start;background:var(--card);border:1.5px solid var(--line);border-left:5px solid var(--accent);border-radius:var(--r-s);padding:16px 22px}
+.fl .lab{font-family:var(--font-head);font-weight:700;font-size:19px;color:var(--ink);white-space:nowrap}
+.fl ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px 0}
+.fl li{font-size:15.5px;line-height:1.45;color:var(--text)}
+.fl li:not(:last-child)::after{content:"·";margin:0 10px;color:var(--mute);font-weight:700}
+.todo{display:grid;gap:10px}
+.td{background:var(--card);border:1.5px solid var(--line);border-radius:var(--r-l);padding:14px 20px;display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+.td>b{width:26px;height:26px;border-radius:50%;background:var(--badge-bg);color:var(--badge-ink);font-family:var(--font-head);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.td .g{font-size:14.5px;color:var(--soft)}
+.td .a{font-size:15.5px;font-weight:600;color:var(--ink)}
+.td .cap{color:var(--mute);margin-bottom:3px;font-size:11px}
+.rsum{font-size:16px;color:var(--text);margin:0 0 14px}
+.rc{display:grid;grid-template-columns:118px 76px minmax(0,1.2fr) minmax(0,1fr);gap:14px;align-items:start;padding:12px 0;border-top:1px solid var(--line);font-size:14.5px}
+.rc .st{font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 8px;border-radius:var(--r-s);justify-self:start;white-space:nowrap}
+.rc .st.confirmed{background:var(--ok-soft);color:var(--ok)}
+.rc .st.corrected{background:var(--accent-soft);color:var(--accent-strong)}
+.rc .st.contradicted{background:var(--accent);color:var(--accent-ink)}
+.rc .st.unreachable{background:var(--panel);color:var(--soft)}
+.rc .sl{color:var(--mute);font-weight:700}
+.rc .ln{color:var(--text)}
+.rc .nt{color:var(--soft)}
+.rc a{color:var(--accent-strong)}
+.rnot{font-size:14px;color:var(--soft);margin:14px 0 0}
+@media (max-width:760px){.fl{grid-template-columns:1fr;gap:6px}.td{grid-template-columns:auto minmax(0,1fr)}.td .a{grid-column:2}.rc{grid-template-columns:1fr 1fr}.rc .ln,.rc .nt{grid-column:1 / 3}}
+.ck{display:grid;grid-template-columns:108px minmax(0,1.5fr) minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line);font-size:14.5px}
+.ck .st{font-size:11.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:3px 8px;border-radius:var(--r-s);justify-self:start;white-space:nowrap}
+.ck .st.confirmed{background:var(--ok-soft);color:var(--ok)}
+.ck .st.corrected{background:var(--accent-soft);color:var(--accent-strong)}
+.ck .st.unreachable{background:var(--panel);color:var(--soft)}
+.ck .ln{color:var(--text)}
+.ck .src{color:var(--soft)}
+.ck a{color:var(--accent-strong)}
+@media (max-width:760px){.ck{grid-template-columns:1fr}}
+.chip{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.06em;line-height:1;padding:3px 6px 2.5px;border:1.2px solid var(--chip-line);color:var(--chip-ink);border-radius:var(--r-s);vertical-align:1px;white-space:nowrap}
+.chip.unv{border-color:var(--mute);color:var(--soft)}
+.left{font-size:14px;color:var(--soft);margin:26px 0 0}
+.foot{font-size:13px;color:var(--mute);margin:16px 0 0}
+
+.dock{position:fixed;left:0;right:0;bottom:0;background:var(--dock-bg);color:var(--dock-ink);border-top:4px solid var(--dock-edge)}
+.dock .in{max-width:1180px;margin:0 auto;padding:14px 28px}
+.dhead{display:flex;justify-content:space-between;align-items:baseline;gap:20px}
+.dhead .q1{font-family:var(--font-head);font-weight:var(--head-weight);font-size:19px;line-height:1.3}
+.dlead{font-size:14.5px;color:var(--dock-soft);margin-left:12px}
+.dcount{font-family:var(--font-head);font-size:12.5px;font-weight:700;letter-spacing:.02em;margin-left:12px;padding:3px 9px;border-radius:var(--r-pill);background:var(--dock-ink);color:var(--dock-bg);vertical-align:2px;white-space:nowrap}
+.dright{display:flex;align-items:center;gap:16px;flex:none}
+.how{display:inline-flex;align-items:center;gap:8px;background:var(--dock-ink);color:var(--dock-bg);font-family:var(--font-head);font-weight:700;font-size:13.5px;letter-spacing:.02em;padding:7px 14px;border-radius:var(--r-pill);white-space:nowrap}
+.dtoggle{font:inherit;font-size:13px;color:var(--dock-ink);background:transparent;border:1px solid var(--dock-soft);border-radius:var(--r-pill);padding:4px 14px;cursor:pointer}
+.dtoggle:hover{border-color:var(--dock-ink)}
+.dbody{margin-top:10px}
+.dbody[hidden]{display:none}
+.dgroup{color:var(--dock-soft);margin:0 0 8px}
+.dq{display:grid;grid-template-columns:auto minmax(0,1.7fr) minmax(0,1fr);gap:16px;align-items:start;padding:12px 0;border-top:1px solid var(--dock-line)}
+.dq.other{border-top-style:dashed}
+.dq>b{width:22px;height:22px;border-radius:50%;background:var(--dock-ink);color:var(--dock-bg);font-family:var(--font-head);font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center}
+.dq.other>b{background:transparent;color:var(--dock-ink);border:1.2px solid var(--dock-ink)}
+.dq .qq{font-size:15.5px;font-weight:600;line-height:1.4}
+.dq .settles{font-size:13px;line-height:1.45;color:var(--dock-soft);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.dq .settles>span:first-child{font-family:var(--font-head);font-weight:var(--cap-weight);font-size:10.5px;letter-spacing:var(--cap-track);margin-right:8px;opacity:.8}
+.dock .chip{border-color:var(--dock-chip);color:var(--dock-chip)}
+.dnext{margin-top:2px;padding-top:10px;border-top:1px solid var(--dock-line);font-size:13px;color:var(--dock-soft);display:flex;justify-content:space-between;align-items:center;gap:16px}
+.dall{font:inherit;font-size:13px;font-weight:700;color:var(--dock-ink);background:transparent;border:1px solid var(--dock-ink);border-radius:var(--r-pill);padding:5px 14px;cursor:pointer;white-space:nowrap}
+.dall:hover{background:var(--dock-ink);color:var(--dock-bg)}
+.dmore[hidden]{display:none}
+.dbody.open{max-height:52vh;overflow-y:auto}
+
+@media (max-width:860px){.stepper .node span{display:none}.stepper .node.on span{display:inline}h1{font-size:30px}dl{padding-left:18px}}
+@media (max-width:760px){.dq{grid-template-columns:auto minmax(0,1fr)}.dq .settles{grid-column:2}}
+</style>
+</head>
+<body data-bullet="__BULLET__">
+<div class="wrap" id="app"></div>
+<div class="dock" id="dock"></div>
+<script>
+const DATA = __DATA__;
+const THEME = __THEME__;
+
+const el = (t, c, x) => { const n = document.createElement(t); if (c) n.className = c; if (x !== undefined) n.textContent = x; return n; };
+const marked = (text) => {
+  const f = document.createDocumentFragment();
+  String(text).split(/(\((?:GUESS|UNVERIFIED)\)|\b(?:GUESS|UNVERIFIED)\b)/).forEach(part => {
+    const m = part.match(/GUESS|UNVERIFIED/);
+    if (m && part.replace(/[()]/g, "") === m[0]) f.append(el("span", "chip" + (m[0] === "UNVERIFIED" ? " unv" : ""), m[0]));
+    else f.append(document.createTextNode(part));
+  });
+  return f;
+};
+const app = document.getElementById("app"), dock = document.getElementById("dock");
+const STEPS = DATA.steps, NAMES = DATA.stepNames, LATEST = STEPS.length - 1;
+
+function header(i) {
+  const br = el("div", "brand", THEME.brand); br.append(el("span", "", THEME.programme)); app.append(br);
+  const st = el("div", "stepper");
+  st.append(el("div", "now", "STEP " + (i + 1) + " OF " + NAMES.length));
+  NAMES.forEach((s, k) => {
+    if (k) st.append(el("div", "sbar" + (k <= LATEST ? " done" : "")));
+    const n = el("div", "node"); n.append(el("i")); n.append(el("span", "", s));
+    if (k === i) n.classList.add("on");
+    else if (k <= LATEST) { n.classList.add("done", "go"); n.setAttribute("role", "button"); n.tabIndex = 0; n.title = "Go to " + s; n.addEventListener("click", () => show(k)); n.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(k); } }); }
+    st.append(n);
+  });
+  app.append(st);
+}
+const sec = (n, t) => { const d = el("div", "sec"); d.append(el("b", "", String(n))); d.append(el("span", "cap", t)); d.append(el("i")); return d; };
+
+function buildDock(S, step) {
+  const pad = () => { document.body.style.paddingBottom = (dock.offsetHeight + 36) + "px"; };
+  const inn = el("div", "in");
+  const dHead = el("div", "dhead"), dTitle = el("div");
+  dTitle.append(el("span", "q1", S.title));
+  const total = S.total || (step && step.boxes ? (JSON.stringify(step.boxes).match(/GUESS/g) || []).length : 0);
+  const top = Math.min(S.top || 3, (S.items || []).length), rest = (S.items || []).length - top;
+  const gIn = its => its.reduce((n, it) => n + (String(it.settles).match(/GUESS/g) || []).length, 0);
+  const topG = gIn((S.items || []).slice(0, top)), allG = Math.max(total, gIn(S.items || []));
+  const gWord = step && step.type === "target" ? " guesses behind my pick" : " guesses";
+  const dCount = el("span", "dcount", topG + " of " + allG + gWord); if (allG && top) dTitle.append(dCount);
+  dTitle.append(el("span", "dlead", S.lead)); dHead.append(dTitle);
+  const dRight = el("div", "dright"); const how = el("span", "how");
+  how.insertAdjacentHTML("beforeend", '<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M4 3h12a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H9.4L5.6 17.3A.6.6 0 0 1 4.6 16.9V14H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/></svg>');
+  how.append(el("span", "", "Answer in the chat")); dRight.append(how);
+  const hasBody = (S.items && S.items.length) || S.other || S.next;
+  const dToggle = el("button", "dtoggle", "Hide"); dToggle.type = "button"; if (hasBody) dRight.append(dToggle); dHead.append(dRight); inn.append(dHead);
+  const dBody = el("div", "dbody");
+  if (S.group) dBody.append(el("div", "dgroup cap", S.group));
+  const dMore = el("div", "dmore"); dMore.hidden = true;
+  (S.items || []).forEach((it, i) => { const c = el("div", "dq"); c.append(el("b", "", String(i + 1))); c.append(el("div", "qq", it.q)); const s = el("div", "settles"); s.append(el("span", "", "SETTLES")); s.append(marked(it.settles)); c.append(s); (i < top ? dBody : dMore).append(c); });
+  let dAll = null;
+  if (rest > 0) {
+    dBody.append(dMore);
+    dAll = el("button", "dall", "Show all " + (top + rest) + " sharpeners"); dAll.type = "button";
+    dAll.addEventListener("click", () => { dMore.hidden = !dMore.hidden; dBody.classList.toggle("open", !dMore.hidden); dAll.textContent = dMore.hidden ? "Show all " + (top + rest) + " sharpeners" : "Show the top " + top; dCount.textContent = (dMore.hidden ? topG : allG) + " of " + allG + gWord; pad(); });
+  }
+  if (S.other) { const c = el("div", "dq other"); c.append(el("b", "", "+")); c.append(el("div", "qq", S.other)); c.append(el("div")); dBody.append(c); }
+  if (S.next || dAll) { const nx = el("div", "dnext"); nx.append(el("span", "", S.next || "")); if (dAll) nx.append(dAll); dBody.append(nx); }
+  if (hasBody) inn.append(dBody); dock.append(inn);
+
+  dToggle.addEventListener("click", () => { dBody.hidden = !dBody.hidden; dToggle.textContent = dBody.hidden ? "Show" : "Hide"; pad(); });
+  pad();
+}
+
+function checked(S, n) {
+  if (!S.checked || !S.checked.length) return;
+  app.append(n ? sec(n, "What I checked") : el("div", "ghead cap", "What I checked"));
+  const box = el("div");
+  const lab = { confirmed: "Confirmed", corrected: "Corrected", unreachable: "Could not reach" };
+  S.checked.forEach(c => { const r = el("div", "ck"); r.append(el("span", "st " + c.status, lab[c.status] || c.status)); const ln = el("span", "ln"); ln.append(marked(c.line)); r.append(ln); const src = el("span", "src"); if (c.url) { const a = el("a", "", c.source || "source"); a.href = c.url; a.target = "_blank"; a.rel = "noopener"; src.append(a); } else src.append(document.createTextNode(c.source || "")); r.append(src); box.append(r); });
+  app.append(box);
+}
+
+function viewStart(S) {
+  app.append(el("p", "eyebrow cap", S.eyebrow));
+  app.append(el("h1", "", S.title)); app.append(el("p", "sub", S.sub));
+  let n = 0;
+  if (S.needs) {
+    app.append(sec(++n, "What I need from you"));
+    const g = el("div", "needs");
+    S.needs.forEach((x, i) => { const c = el("div", "need"); c.append(el("span", "badge", String(i + 1))); const d = el("div"); d.append(el("h2", "", x[0])); d.append(el("p", "", x[1])); c.append(d); g.append(c); });
+    app.append(g);
+  }
+  if (S.flow) {
+    app.append(sec(++n, "What happens next"));
+    const f = el("div", "flow"); S.flow.forEach((t, i) => { const d = el("div"); d.append(el("b", "", String(i + 1))); d.append(el("p", "", t)); f.append(d); }); app.append(f);
+  }
+  if (S.read) { app.append(sec(++n, "What I read")); app.append(el("p", "read", S.read)); }
+  if (S.fields) {
+    app.append(sec(++n, "What I found"));
+    const g = el("div", "fields");
+    S.fields.forEach(([lab, txt]) => { const open = /^Not stated/.test(txt) || /Not stated\.$/.test(txt); const c = el("div", "fld" + (open ? " open" : "")); c.append(el("div", "cap", lab)); const p = el("p"); p.append(marked(txt)); c.append(p); g.append(c); });
+    app.append(g);
+  }
+  if (S.differ) { app.append(sec(++n, "Where the deck and the website differ")); app.append(el("p", "read", S.differ)); }
+}
+
+function viewTarget(S) {
+  app.append(el("p", "eyebrow cap", DATA.startup + " · Primary target · " + S.mode));
+  app.append(el("h1", "", S.question)); app.append(el("p", "sub", S.questionSub));
+
+  app.append(sec(1, "Where you are today"));
+  const gap = el("div", "two");
+  [["Who pays you today", S.gap[0]], ["Who your deck is built for", S.gap[1]]].forEach(([lab, txt]) => { const b = el("div", "stmt"); b.append(el("div", "cap", lab)); b.append(el("p", "", txt)); gap.append(b); });
+  app.append(gap);
+
+  app.append(sec(2, "Where each candidate sits"));
+  const all = S.groups.flatMap(g => g.cards);
+  const map = el("div", "map");
+  const lg = el("div", "legend");
+  [["var(--accent)", "My pick", false], ["var(--badge-bg)", "Other candidates", false], ["", "My addition, not in your material", true]].forEach(([col, t, dash]) => { const sp = el("span"); const u = el("u"); if (dash) u.style.border = "1.5px dashed var(--ink)"; else u.style.background = col; sp.append(u); sp.append(document.createTextNode(t)); lg.append(sp); });
+  map.append(lg);
+  const X = v => 200 + v * 245, Y = v => 330 - v * 78;
+  let svg = '<svg viewBox="0 0 1000 402" role="img" aria-label="Candidates plotted by traction and strategy">';
+  svg += '<text class="t-axis" x="8" y="18">Strategy: who the deck is built for ↑</text>';
+  svg += '<line class="ax" x1="170" y1="30" x2="170" y2="352"/><line class="ax" x1="170" y1="352" x2="992" y2="352"/>';
+  svg += '<line class="gridl" x1="170" y1="184" x2="992" y2="184"/><line class="gridl" x1="568" y1="30" x2="568" y2="352"/>';
+  svg += '<text class="t-tick" x="158" y="97" text-anchor="end">In the deck</text><text class="t-tick" x="158" y="253" text-anchor="end">Outside the deck</text><text class="t-tick" x="158" y="325" text-anchor="end">Not in the material</text>';
+  svg += '<text class="t-tick" x="200" y="373" text-anchor="middle">None yet</text><text class="t-tick" x="445" y="373" text-anchor="middle">Partners</text><text class="t-tick" x="812" y="373" text-anchor="middle">Paying</text>';
+  svg += '<text class="t-axis" x="992" y="397" text-anchor="end">Traction: who pays today →</text>';
+  svg += '<text class="t-cap" x="182" y="174">In the deck, no customer yet</text><text class="t-cap" x="984" y="174" text-anchor="end">In the deck, paying</text><text class="t-cap" x="984" y="204" text-anchor="end">Paying, outside the deck</text>';
+  all.forEach(c => {
+    const pick = c.l === S.pick, cx = X(c.x), cy = Y(c.y);
+    svg += '<g class="dot' + (pick ? " pick" : "") + (c.hollow ? " hollow" : "") + '" data-l="' + c.l + '"><title>' + c.l + ". " + c.title + '</title>' + (pick ? '<circle class="ring" cx="' + cx + '" cy="' + cy + '" r="29"/>' : '') + '<circle class="c" cx="' + cx + '" cy="' + cy + '" r="20"/><text class="l" x="' + cx + '" y="' + (cy + 6) + '" text-anchor="middle">' + c.l + '</text></g>';
+  });
+  const W = t => t.length * 6.9, boxes = [];
+  const circ = all.map(c => ({ x: X(c.x), y: Y(c.y), r: c.l === S.pick ? 31 : 22 }));
+  const caps = [{ x1: 178, x2: 372, y1: 160, y2: 180 }, { x1: 856, x2: 992, y1: 160, y2: 180 }, { x1: 826, x2: 992, y1: 190, y2: 210 }];
+  const clash = b => b.x1 < 176 || b.x2 > 994 || b.y1 < 24 || b.y2 > 350 || circ.some(c => b.x1 < c.x + c.r && b.x2 > c.x - c.r && b.y1 < c.y + c.r && b.y2 > c.y - c.r) || boxes.concat(caps).some(o => b.x1 < o.x2 && b.x2 > o.x1 && b.y1 < o.y2 && b.y2 > o.y1);
+  all.slice().sort((a, b) => (b.l === S.pick) - (a.l === S.pick) || b.x - a.x).forEach(c => {
+    if (!c.short) return;
+    const cx = X(c.x), cy = Y(c.y), r = c.l === S.pick ? 31 : 22, w = W(c.short);
+    const opts = [
+      { a: "start", x: cx + r + 6, y: cy + 5, b: { x1: cx + r + 6, x2: cx + r + 6 + w, y1: cy - 8, y2: cy + 9 } },
+      { a: "middle", x: cx, y: cy + r + 16, b: { x1: cx - w / 2, x2: cx + w / 2, y1: cy + r + 3, y2: cy + r + 20 } },
+      { a: "end", x: cx - r - 6, y: cy + 5, b: { x1: cx - r - 6 - w, x2: cx - r - 6, y1: cy - 8, y2: cy + 9 } },
+      { a: "middle", x: cx, y: cy - r - 7, b: { x1: cx - w / 2, x2: cx + w / 2, y1: cy - r - 20, y2: cy - r - 3 } },
+      { a: "end", x: cx + r, y: cy + r + 16, b: { x1: cx + r - w, x2: cx + r, y1: cy + r + 3, y2: cy + r + 20 } },
+      { a: "end", x: cx + r, y: cy - r - 7, b: { x1: cx + r - w, x2: cx + r, y1: cy - r - 20, y2: cy - r - 3 } },
+      { a: "start", x: cx - r, y: cy + r + 16, b: { x1: cx - r, x2: cx - r + w, y1: cy + r + 3, y2: cy + r + 20 } },
+      { a: "start", x: cx - r, y: cy - r - 7, b: { x1: cx - r, x2: cx - r + w, y1: cy - r - 20, y2: cy - r - 3 } },
+      { a: "start", x: cx + r + 4, y: cy + r + 8, b: { x1: cx + r + 4, x2: cx + r + 4 + w, y1: cy + r - 5, y2: cy + r + 12 } },
+      { a: "start", x: cx + r + 4, y: cy - r + 2, b: { x1: cx + r + 4, x2: cx + r + 4 + w, y1: cy - r - 11, y2: cy - r + 6 } },
+      { a: "end", x: cx - r - 4, y: cy + r + 8, b: { x1: cx - r - 4 - w, x2: cx - r - 4, y1: cy + r - 5, y2: cy + r + 12 } },
+      { a: "end", x: cx - r - 4, y: cy - r + 2, b: { x1: cx - r - 4 - w, x2: cx - r - 4, y1: cy - r - 11, y2: cy - r + 6 } }
+    ];
+    const o = opts.find(o => !clash(o.b)); if (!o) return;
+    boxes.push(o.b);
+    svg += '<text class="t-name" x="' + o.x + '" y="' + o.y + '" text-anchor="' + o.a + '">' + c.short + '</text>';
+  });
+  svg += '</svg>';
+  map.insertAdjacentHTML("beforeend", svg);
+  app.append(map);
+
+  app.append(sec(3, "The two front-runners"));
+  const duel = el("div", "two");
+  const side = (lab, d) => { const pick = d.letter === S.pick; const s = el("div", "side" + (pick ? " pick" : "")); s.append(el("div", "cap", lab)); const h = el("h2"); h.append(el("span", "badge" + (pick ? " pick" : ""), d.letter)); h.append(document.createTextNode(d.name)); s.append(h); const p = el("p"); p.append(marked(d.text)); s.append(p); return s; };
+  duel.append(side("Front-runner on traction", S.traction)); duel.append(side("Front-runner on strategy", S.strategy));
+  app.append(duel);
+  const pk = el("div", "pickbox"); pk.append(el("span", "badge pick", S.pick));
+  const pkt = el("div"); pkt.append(el("div", "cap", "My pick")); const pkp = el("p"); pkp.append(el("b", "", S.take[0])); pkp.append(marked(S.take[1])); pkt.append(pkp); pk.append(pkt); app.append(pk);
+  if (S.note && S.note.length) { const note = el("p", "note"); note.append(el("b", "", S.note[0])); note.append(document.createTextNode(S.note[1] || "")); app.append(note); }
+
+  const s4 = sec(4, "All " + all.length + " candidates");
+  const ob = el("button", "", "Open all"); ob.type = "button"; ob.addEventListener("click", () => { const open = ob.textContent === "Open all"; document.querySelectorAll("details.card").forEach(d => d.open = open); ob.textContent = open ? "Close all" : "Open all"; }); s4.append(ob);
+  app.append(s4);
+  S.groups.forEach(g => {
+    app.append(el("div", "ghead cap", g.name));
+    const grid = el("div", "grid" + (g.small ? " small" : ""));
+    g.cards.forEach(c => {
+      const d = el("details", "card" + (c.l === S.pick ? " pick" : "")); d.id = "card-" + c.l;
+      const s = el("summary"); s.append(el("span", "badge" + (c.l === S.pick ? " pick" : ""), c.l));
+      const tt = el("div"); tt.append(el("div", "title", c.title)); const m = el("div", "meta"); m.append(el("span", "prod", c.prod)); m.append(document.createTextNode(" · ")); m.append(marked(c.meta)); tt.append(m); s.append(tt);
+      const r2 = el("div", "row2"); r2.append(el("span", "tag " + c.tag[0], c.tag[1])); r2.append(el("span", "more")); s.append(r2); d.append(s);
+      const dl = el("dl"); [["Traction", c.traction, ""], ["Strategy", c.strategy, ""], ["For", c.pro, "pro"], ["Against", c.con, "con"]].forEach(([k, v, cls]) => { dl.append(el("dt", cls, k)); const dd = el("dd"); dd.append(marked(v)); dl.append(dd); });
+      d.append(dl); grid.append(d);
+    });
+    app.append(grid);
+  });
+  if (S.leftOut) { const lo = el("p", "left"); lo.append(marked(S.leftOut)); app.append(lo); }
+  const ft = el("p", "foot"); ft.append(marked(S.foot)); app.append(ft);
+  document.querySelectorAll(".dot").forEach(g => g.addEventListener("click", () => { const d = document.getElementById("card-" + g.getAttribute("data-l")); if (!d) return; d.open = true; d.scrollIntoView({ behavior: "smooth", block: "center" }); d.classList.add("flash"); setTimeout(() => d.classList.remove("flash"), 1400); }));
+}
+
+function viewDimension(S) {
+  app.append(el("p", "eyebrow cap", DATA.startup + " · " + S.eyebrow));
+  app.append(el("h1", "", S.title)); if (S.closing) app.append(el("p", "sub", S.closing));
+  const tg = el("div", "target"); tg.append(el("span", "badge pick", DATA.target.letter));
+  const tt = el("div"); tt.append(el("div", "cap", "Your target")); const tp = el("p"); tp.append(marked(DATA.target.text)); tt.append(tp); tg.append(tt); app.append(tg);
+  const grid = el("div", "grid boxes" + ([3, 5, 6].includes(S.boxes.length) ? " three" : ""));
+  S.boxes.forEach(b => {
+    const box = el("div", "box"); box.append(el("div", "cap", b.label));
+    const ul = el("ul"); b.bullets.forEach(t => { const li = el("li"); const m = t.match(/^(\d+)\. (.*)$/); if (m) { li.className = "num"; li.setAttribute("data-n", m[1]); li.append(marked(m[2])); } else li.append(marked(t)); ul.append(li); });
+    box.append(ul); grid.append(box);
+  });
+  app.append(grid);
+  const ft = el("p", "foot"); ft.append(marked(S.foot)); app.append(ft);
+}
+
+function viewFull(S) {
+  app.append(el("p", "eyebrow cap", DATA.startup + " · " + S.eyebrow));
+  app.append(el("h1", "", S.title)); if (S.closing) app.append(el("p", "sub", S.closing));
+  let n = 0;
+  app.append(sec(++n, "Your ICP on one slide"));
+  const full = el("div", "full");
+  S.lines.forEach(L => { const r = el("div", "fl"); r.append(el("div", "lab", L.label)); const ul = el("ul"); String(L.text).split(/\s+·\s+/).forEach(f => { const li = el("li"); li.append(marked(f)); ul.append(li); }); r.append(ul); full.append(r); });
+  app.append(full);
+  if (S.sharpenList && S.sharpenList.length) {
+    app.append(sec(++n, "How to sharpen this ICP"));
+    const td = el("div", "todo");
+    S.sharpenList.forEach((x, i) => { const r = el("div", "td"); r.append(el("b", "", String(i + 1))); const g = el("div"); g.append(el("div", "cap", "The guess")); const gp = el("div", "g"); gp.append(marked(x.guess)); g.append(gp); r.append(g); const a = el("div"); a.append(el("div", "cap", "What settles it")); a.append(el("div", "a", x.action)); r.append(a); td.append(r); });
+    app.append(td);
+  }
+  if (S.research) {
+    app.append(sec(++n, "The research pass"));
+    app.append(el("p", "rsum", S.research.summary));
+    const box = el("div");
+    (S.research.changes || []).forEach(c => { const r = el("div", "rc"); r.append(el("span", "st " + c.status, c.status)); r.append(el("span", "sl", c.slide)); const ln = el("span", "ln"); ln.append(marked(c.line)); r.append(ln); const nt = el("span", "nt"); nt.append(document.createTextNode(c.note ? c.note + " " : "")); if (c.url) { const a = el("a", "", c.source || "source"); a.href = c.url; a.target = "_blank"; a.rel = "noopener"; nt.append(a); } else if (c.source) nt.append(document.createTextNode("(" + c.source + ")")); r.append(nt); box.append(r); });
+    app.append(box);
+    if (S.research.notRun && S.research.notRun.length) app.append(el("p", "rnot", "Could not be run or reached: " + S.research.notRun.join("; ") + "."));
+  }
+  const ft = el("p", "foot"); ft.append(marked(S.foot)); app.append(ft);
+}
+
+function show(i) {
+  app.innerHTML = ""; dock.innerHTML = "";
+  const S = STEPS[i];
+  header(i);
+  ({ start: viewStart, target: viewTarget, full: viewFull }[S.type] || viewDimension)(S);
+  buildDock(S.sharpen, S);
+  window.scrollTo(0, 0);
+}
+show(LATEST);
+</script>
+</body>
+</html>

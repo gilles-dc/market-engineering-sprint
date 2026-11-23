@@ -1,0 +1,47 @@
+{
+ "startup": "Your startup",
+ "stepNames": [
+  "Onboarding",
+  "Target",
+  "WHO",
+  "WHAT",
+  "WHY",
+  "HOW",
+  "WHERE",
+  "Full ICP"
+ ],
+ "target": {
+  "letter": "",
+  "text": ""
+ },
+ "steps": [
+  {
+   "type": "start",
+   "eyebrow": "Market Engineering Sprint · Onboarding",
+   "title": "Start your Market Engineering Sprint",
+   "sub": "I'll read your website and investor deck and write one master document. Every exercise in the sprint reads it and writes its result back into it. It takes about ten minutes.",
+   "needs": [
+    [
+     "Your website",
+     "A link."
+    ],
+    [
+     "Your investor deck",
+     "Upload a PDF or PPTX, or a link I can open."
+    ]
+   ],
+   "flow": [
+    "You share your website and your deck.",
+    "I read both and ask only about what they leave open.",
+    "I write your master document. Then we pick the customer to build your ICP for."
+   ],
+   "sharpen": {
+    "title": "Share your website and your deck",
+    "lead": "Paste the link and attach the file in the chat.",
+    "items": [],
+    "other": "",
+    "next": ""
+   }
+  }
+ ]
+}

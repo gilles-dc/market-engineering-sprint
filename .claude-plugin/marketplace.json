@@ -1,0 +1,16 @@
+{
+  "name": "gilles-dc",
+  "description": "The Market Engineering Sprint as AI skills, by Gilles De Clerck and Cristóbal Alonso.",
+  "owner": {
+    "name": "Gilles De Clerck",
+    "url": "https://gillesdc.com"
+  },
+  "plugins": [
+    {
+      "name": "mes",
+      "displayName": "Market Engineering Sprint",
+      "source": "./mes",
+      "description": "The Market Engineering Sprint as AI skills: an onboarding that writes the startup's master document, then one skill per sprint exercise."
+    }
+  ]
+}
