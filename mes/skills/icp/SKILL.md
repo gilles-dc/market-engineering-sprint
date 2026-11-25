@@ -73,13 +73,20 @@ Then open step 0 with a few lines. Name only what is actually in the document:
 >
 > If you have them, these make it sharper, at any step: a list of your customers or pilots, notes from customer conversations, deals you lost and why.
 
+When the founder's first message already names the mode or the customer ("Use B2C mode. Our ICP is the courier who pays the weekly rental."), that is their answer to that part of step 0: build the candidates inside it and skip the question.
+
 ## Step 0: the target
 
-Work out the mode, B2B or B2C. Ask only if you can't tell.
+**The mode follows who pays.**
+- **A business pays: B2B mode.** This holds when the business's own customers are the people who use the product (B2B2C: an employer buying a health app for its staff, a retailer paying for a service its shoppers use). The ICP is the business that pays; the people who use it are a secondary target. A website that speaks to consumers doesn't change this.
+- **A person pays for themselves: B2C mode.** This holds when they buy it for their work as an individual (a courier renting a bike, a freelancer buying a tool).
+- **Two sides each pay or each have to join** (a marketplace, a platform): each side is its own candidate. The founder picks one side as the ICP, the mode follows that side, and the other side becomes the secondary target.
+
+What the founder says about the mode or the customer decides. When the material points both ways and the founder hasn't said, ask one question before the slide: "Who pays you: [the business] or [the person]?"
 
 Show one slide, **Primary target**: the candidate customers, usually four to eight. Draw them from the deck, the website, the customers or logos named there, and your own view of the market. Include one the startup's material doesn't mention if you see a credible one.
 
-**Each candidate is one type of customer.** One sector, one kind of company, one buyer, one product. If a candidate spans several ("banks, insurers, telecoms and utilities"), split it into one line per type, each with its own evidence. The founder chooses between them here; the WHO step never narrows a candidate on its own.
+**Each candidate is one type of customer.** B2B: one sector, one kind of company, one buyer, one product. B2C: one kind of person in one situation (a life stage, a need or an occasion) and one product: "first-time parents buying a baby monitor", where "parents" spans several. If a candidate spans several ("banks, insurers, telecoms and utilities"), split it into one line per type, each with its own evidence. The founder chooses between them here; the WHO step never narrows a candidate on its own.
 
 | Candidate | Traction | Strategy | For | Against |
 |---|---|---|---|---|
@@ -88,7 +95,7 @@ Show one slide, **Primary target**: the candidate customers, usually four to eig
 | C. … | None yet | Not in the material: my addition | … | … |
 
 Two separate questions, one column each:
-- **Traction: who buys today.** In order of strength: paying customers by name; pilots, pipeline and channel partners that sell to this customer; none yet. Say where each comes from (deck slide, website page, the founder).
+- **Traction: who buys today.** In order of strength. B2B: paying customers by name; pilots, pipeline and channel partners that sell to this customer; none yet. B2C: paying users in this segment, with the numbers the material gives (users, conversion, retention, reviews); sign-ups or a waitlist; a partner that reaches them; none yet. Say where each comes from (deck slide, website page, the founder).
 - **Strategy: who the startup is building for.** What the deck's go-to-market, market sizing and roadmap put first; then what the website leads with; then segments that are your own addition.
 
 The ICP is the best possible customer, which is not always the one who pays today: early customers can be small, opportunistic or network deals. A candidate with no paying customer yet is not a bad candidate; write "None yet", never a judgement.
@@ -107,11 +114,13 @@ The founder sees their own plan first, and further down the options they may not
 
 End with:
 - "Which one do we build the ICP for? Pick a letter, or correct one."
-- a **Sharpen my pick** block (format under "Sharpening"). Its questions cover the guesses that would change your recommendation, starting with: "Where is your pipeline today: which of these, and roughly how much?"
+- a **Sharpen my pick** block (format under "Sharpening"). Its questions cover the guesses that would change your recommendation, starting with, B2B: "Where is your pipeline today: which of these, and roughly how much?"; B2C: "Which of these segments signs up or pays most today, and roughly how many?"
 
 A second kind of customer the founder also wants (a channel partner, a second product's buyer) is a **secondary target**: note it and come back to it after step 6. Never blend two customers into one ICP.
 
 **B2B: the ICP is the account that pays.** WHO describes that company. The person who signs is named in HOW, next to the champion. End users are described where they matter, and are never the ICP themselves.
+
+**B2C: the ICP is the person who pays.** When someone else uses the product (a parent buying for a child, a partner buying a gift), WHO describes the payer, and the user appears in WHY and HOW where they shape the purchase.
 
 ## Steps 1–5: one dimension each
 
@@ -269,21 +278,21 @@ Ask: "Approve this as your ICP, or change something?"
 
 On approval:
 - write the full ICP slide and the sharpening list into the ICP section of `mes/startup.md`, with the date and a link to `mes/icp/slides.md`;
-- if a secondary target was noted, offer it in short form: company type, geography, buyer, champion, motivation, five lines;
+- if a secondary target was noted, offer it in short form, in its own mode: B2B as company type, geography, buyer, champion, motivation; B2C as who they are, life stage, trigger, what they pay, where to find them; five lines;
 - end there. Don't point to the next exercise: each exercise of the sprint runs in its own session.
 
 ## Research, step by step
 
 Research fills in and checks; the founder's corrections still decide. Each step researches its own dimension only, within its budget, and logs every search and source in `mes/icp/working.md`.
 
-| Step | What to research |
-|---|---|
-| 0 Target | Who the named customers and partners are (sector, size, what they bought), and one or two facts that separate the candidates. |
-| WHO | The companies that fit: how many there are, how big the named examples are, which rules they fall under, how the team around the problem is organised. Job ads for the role that does the painful work show that anatomy. |
-| WHAT | What these companies use today, from vendor documentation, case studies, community forums and reviews of the current solution. |
-| WHY | A source for every figure and fact in the problem and the cost of inaction (a fine level, a ticket share, a breach cost), and the date of every trigger. |
-| HOW | How this kind of company buys: procurement and regulatory steps a vendor must pass, typical cycle length, the roles involved. |
-| WHERE | Every name: that the podcast, newsletter, community and event exists and is active, with a date where there is one. Then run the searches this customer would type, and report what comes up and whether the startup or its competitors appear. |
+| Step | B2B: what to research | B2C: what to research |
+|---|---|---|
+| 0 Target | Who the named customers and partners are (sector, size, what they bought), and one or two facts that separate the candidates. | How large each segment is in the named countries, and what the startup's own numbers say per segment (users, reviews, waitlist). |
+| WHO | The companies that fit: how many there are, how big the named examples are, which rules they fall under, how the team around the problem is organised. Job ads for the role that does the painful work show that anatomy. | The people who fit: how many there are in the named countries (national statistics, Eurostat), where they live, what they already buy, and the words they use for themselves in reviews, Reddit threads and comments. |
+| WHAT | What these companies use today, from vendor documentation, case studies, community forums and reviews of the current solution. | What they use and do today, from app store, Trustpilot and Amazon reviews of the products they use now, and the habits they describe on Reddit and in forums. |
+| WHY | A source for every figure and fact in the problem and the cost of inaction (a fine level, a ticket share, a breach cost), and the date of every trigger. | A source for every figure behind the fear or aspiration (a health statistic, a cost), what people spend in this space, and the date or season of every trigger. |
+| HOW | How this kind of company buys: procurement and regulatory steps a vendor must pass, typical cycle length, the roles involved. | How they decide: the review sites and people they check, the trial and refund norms of the category, and what reviewers say made them hesitate or buy. |
+| WHERE | Every name: that the podcast, newsletter, community and event exists and is active, with a date where there is one. Then run the searches this customer would type, and report what comes up and whether the startup or its competitors appear. | Same as B2B. |
 
 - **A dead or unreachable source:** swap a dead name for a live one of the same kind; never invent one. If a site blocks you, say so in one line and move on. Without web tools, mark each name UNCHECKED.
 - **Optional connectors,** never required: a review scraper (Apify, Bright Data) for G2, Capterra, Trustpilot and app stores; Apollo to run the WHO filters and count the people and companies that match.
@@ -345,7 +354,7 @@ Keep the numbers, the names, the trigger, the edge and the GUESS marks.
 ## Checks before showing a slide
 
 From the workshop's three mistakes:
-1. **The wrong customer:** is this the account that pays, with the pain level, budget and authority to buy?
+1. **The wrong customer:** B2B: is this the account that pays, with the pain level, budget and authority to buy? B2C: is this the person who pays, with the pain or wish, the money and the moment to act? B2B2C and marketplaces: is this the side that was picked, with the other side kept as the secondary target?
 2. **Everyone at once:** does it describe one customer type, or several blended together?
 3. **Not specific enough:** could someone build a list of 50 from this and know who to call first?
 
@@ -353,7 +362,7 @@ And:
 4. Every box is filled.
 5. Numbers and names on every slide; ranges narrow.
 6. The trigger is an event, with a moment.
-7. B2B: buyer and champion are named as roles, and may be different people.
+7. B2B: buyer and champion are named as roles, and may be different people. B2C: when payer and user differ, WHO describes the payer.
 8. WHERE has names, never categories.
 9. Every GUESS and UNVERIFIED mark is in place.
 10. The step ends on its question, and nothing from the next step is on the screen.
