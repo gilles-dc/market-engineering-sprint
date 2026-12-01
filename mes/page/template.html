@@ -658,7 +658,7 @@ function selReply() {
 const stepLabel = n => String(n).charAt(0) + String(n).slice(1).toLowerCase();
 function selUpdate() {
   if (!SEL || !SEL.out) return;
-  const r = selReply(), has = !!r && r !== SEL.initial;
+  const r = selReply().replace(/…\./g, "…"), has = !!r && r !== SEL.initial;
   SEL.out.textContent = r; SEL.panel.hidden = !has;
   const tg = dock.querySelector(".dtoggle"), b = dock.querySelector(".dbody");
   if (tg && b && b.hidden) tg.textContent = has ? "Show your reply" : "Show";
@@ -670,7 +670,7 @@ function selPanel() {
   const w = el("div", "drep"); w.hidden = true; SEL.panel = w; w.append(el("div", "cap", "Your reply · paste it in the chat"));
   const out = el("div", "rt"); SEL.out = out; w.append(out);
   const bt = el("button", "cpy", "Copy reply"); bt.type = "button";
-  bt.addEventListener("click", () => { const txt = selReply(); const done = () => { bt.textContent = "Copied: paste it in the chat"; setTimeout(() => bt.textContent = "Copy reply", 2500); }; const fb = () => { const r = document.createRange(); r.selectNodeContents(out); const s = getSelection(); s.removeAllRanges(); s.addRange(r); let ok = false; try { ok = document.execCommand("copy"); } catch (e) {} if (ok) done(); else bt.textContent = "Selected: copy it with Cmd+C"; }; try { navigator.clipboard.writeText(txt).then(done, fb); } catch (e) { fb(); } });
+  bt.addEventListener("click", () => { const txt = selReply().replace(/…\./g, "…"); const done = () => { bt.textContent = "Copied: paste it in the chat"; setTimeout(() => bt.textContent = "Copy reply", 2500); }; const fb = () => { const r = document.createRange(); r.selectNodeContents(out); const s = getSelection(); s.removeAllRanges(); s.addRange(r); let ok = false; try { ok = document.execCommand("copy"); } catch (e) {} if (ok) done(); else bt.textContent = "Selected: copy it with Cmd+C"; }; try { navigator.clipboard.writeText(txt).then(done, fb); } catch (e) { fb(); } });
   w.append(bt);
   const body = inn.querySelector(".dbody"); if (body && body.parentNode) body.prepend(w); else inn.querySelector(".dhead").after(w);
   SEL.initial = selReply();
@@ -1244,7 +1244,7 @@ function szLevers(L) {
     const v = el("div", "lv");
     if (act && l.lever !== false) v.append(szEdit(l.name, l.value, l.from === "open"));
     if (l.set) { const m = el("div", "szset"); m.append(el("b", "", "Set in " + l.set)); if (act && l.lever !== false) m.append(document.createTextNode(" · a change here changes it everywhere")); v.append(m); }
-    else { const s = el("div", "szval"); s.append(marked(String(l.value))); v.append(s); }
+    else if (!(act && l.lever !== false)) { const s = el("div", "szval"); s.append(marked(String(l.value))); v.append(s); }
     r.append(v);
     const s = el("div", "ls"); if (l.from) s.append(el("span", "tag szt " + l.from, SZTAG[l.from] || l.from)); if (l.src) { const d = el("div", "szd"); d.append(marked(l.src)); s.append(d); } r.append(s);
     w.append(r);
