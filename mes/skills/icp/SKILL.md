@@ -34,7 +34,7 @@ This is a wizard. **One step per turn.** Do the step, show its output, end on it
 | 5 WHERE | same | same |
 | 6 Full ICP | Compress the five slides, list what to check | Approves |
 
-**When the founder replies to a step:** apply their corrections, show only the lines that changed, save the slide, then draft the next step in the same turn and stop on its question. "Next", "ok" or "skip" means the draft stands. If they say "pause", save and stop.
+**When the founder replies to a step:** apply their corrections, show only the lines that changed, save the slide, then draft the next step in the same turn and stop on its question. A reply that starts "Back to <step>:" changes an answered step: apply it there, redo the steps after it that rest on it, say in one line what moved, and stop on the question of the step that was waiting. "Next", "ok" or "skip" means the draft stands. If they say "pause", save and stop.
 
 **Research happens inside every step.** Each step researches only its own dimension, which keeps each one short: about three minutes, and at most eight searches or page reads. When the budget is spent, stop and mark what is still open. What to research at each step is under "Research, step by step".
 
@@ -277,6 +277,7 @@ Compress the five slides into the full ICP slide (format below) and show it with
 Ask: "Approve this as your ICP, or change something?"
 
 On approval:
+- write the Export step, `8-export.json` (type `export` in `schema.md`): the ICP slide as approved (the five dimensions, each a heading with its lines) and the secondary target if noted, word for word as approved; rebuild and say in one line that the Export tab has it ready to copy into their Google Doc;
 - write the full ICP slide and the sharpening list into the ICP section of `mes/startup.md`, with the date and a link to `mes/icp/slides.md`;
 - if a secondary target was noted, offer it in short form, in its own mode: B2B as company type, geography, buyer, champion, motivation; B2C as who they are, life stage, trigger, what they pay, where to find them; five lines;
 - end there. Don't point to the next exercise: each exercise of the sprint runs in its own session.

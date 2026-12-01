@@ -24,6 +24,8 @@ The brand voice is Gilles's voice. The reason these rules exist: the copy must n
 ### 1.2 Say the thing
 
 - **The zero-fact test.** For each sentence: what does the reader know after it that they didn't before? If nothing, cut it. Typical offenders sound interesting and carry nothing: "Each one promises something different, and each leaves something out." "That gap is the whole question." "Single origin names a place, and the place can be large."
+- **Fixed names are exempt** from the banned-word list: a report title, a law's own category, a product name. Quote them as they are.
+- **No tacked-on ", and …" clause.** Never finish a statement and then bolt a loosely related fact onto it with a comma and "and" ("Tricking staff starts 36% of incidents, and a breach in finance averages $5.56M"). It is an AI tell. If the second fact belongs, build it into the sentence's logic ("…which cost a bank up to…", "because…") or give it its own sentence; otherwise cut it.
 - **Write the answer.** Never describe that an answer exists ("how much the evidence supports has a concrete answer"). State the amount, then link.
 - **Never announce what comes next:** "it matters for two reasons", "here's the catch", "now the detail that changes how the table reads". State reason one, then reason two.
 - **No stage directions or narration of the text itself:** "which is the point of doing it here", "which makes the discrepancy worth resolving", "that is the whole argument in one move", "this post is an attempt to", "each gets its own section below", "it is worth being precise", "it helps to state plainly". Meaning should come through the material, implied between the lines. Draft thinking out loud if needed, then delete everything the meaning survives without.

@@ -1,0 +1,105 @@
+{
+  "type": "intro",
+  "eyebrow": "Competitive matrix · Start",
+  "title": "Your competitive matrix",
+  "sub": "Your competitor table, drawn as a map of the market: two axes along which customers want different things, every alternative placed, and you alone in the corner built for your customer.",
+  "inputs": [
+    {
+      "label": "Your competitor table",
+      "note": "its columns, value dimensions and who is best for what"
+    },
+    {
+      "label": "Your category",
+      "note": "the slice your corner has to match"
+    },
+    {
+      "label": "Your value proposition and ICP",
+      "note": "the trade-off your customer accepts"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Axes",
+      "line": "Eight to twelve candidate axes from your table and from how competitors describe whom they serve; both ends name a position some customers choose. You pick, add or reframe"
+    },
+    {
+      "name": "Matrix",
+      "line": "Your axes paired two or three ways, each pair drawn with every player; I suggest one, you pick or move a player"
+    },
+    {
+      "name": "Check",
+      "line": "The matrix checks, and against your table and category"
+    }
+  ],
+  "outputs": [
+    {
+      "label": "Your competitive matrix",
+      "note": "two named axes, you alone in your corner"
+    },
+    {
+      "label": "Your corner in one sentence",
+      "note": "who it is for, and which customers you leave to whom"
+    },
+    {
+      "label": "This page",
+      "note": "every step, to come back to"
+    }
+  ],
+  "example": {
+    "label": "What good looks like",
+    "cap": "Past sprint teams and the method's slides. Both ends of each axis serve some customer",
+    "table": {
+      "cols": [
+        "Startup",
+        "Across",
+        "Up"
+      ],
+      "narrowFirst": true,
+      "rows": [
+        [
+          "AI agent builder, B2B",
+          "Proprietary solutions ↔ Open-source platforms",
+          "Developer-first ↔ Non-technical users"
+        ],
+        [
+          "AI brainstorming, B2B",
+          "Inside-the-box ideas ↔ Out-of-the-box ideas",
+          "Generalist ↔ Marketing-focused"
+        ],
+        [
+          "Business software",
+          "All-in-one solutions ↔ Monoproducts",
+          "Microbusiness tools ↔ Enterprise business management"
+        ],
+        [
+          "Weak, for contrast",
+          "More convenient ↔ Less convenient",
+          "More expensive ↔ Less expensive (reads as better and worse)"
+        ]
+      ]
+    }
+  },
+  "roles": {
+    "me": [
+      "Find the axes in your table and in how competitors describe whom they serve",
+      "Place every player from its cells in your table",
+      "Run the checks"
+    ],
+    "you": [
+      "Tell me the trade-off you make on purpose",
+      "Choose the axes and the pair, move any player",
+      "Correct what I got wrong and approve"
+    ]
+  },
+  "legend": [
+    "GUESS = my estimate: check it and give me yours",
+    "Every placement cites a row of your table"
+  ],
+  "sharpen": {
+    "title": "Ready to start?",
+    "lead": "Say \"go\" in the chat. Any axis you already have in mind? Name it in the same message.",
+    "items": [],
+    "other": "",
+    "next": ""
+  }
+}

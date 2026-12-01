@@ -89,9 +89,9 @@ If the founder brings feedback from a session on an earlier exercise, send them 
 | Day 1 | Why now | `why-now` | Why now |
 | Day 2 | Value proposition | `value-proposition` | Value proposition |
 | Day 2 | Category | `category-definition` | Category |
-| Day 2 | Competitive matrix | `competitive-matrix` | Competitive matrix |
+| Day 3 | Competitor comparison table | `competitor-table` | Competitor table |
+| Day 3 | Competitive matrix | `competitive-matrix` | Competitive matrix |
 | Day 3 | Market size | `market-sizing` | Market size |
-| Day 3 | Competitor comparison table | `competitive-analysis` | Competitor table |
 | Day 3 | USP | `usp` | USP |
 | Final | Investor storyline | `investor-storyline` | Storyline |
 

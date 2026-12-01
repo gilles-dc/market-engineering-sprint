@@ -58,7 +58,7 @@ _Filled by `market-sizing`. Notes: `mes/market-sizing/`._
 
 ## Competitor table
 
-_Filled by `competitive-analysis`. Notes: `mes/competitive-analysis/`._
+_Filled by `competitor-table`. Notes: `mes/competitor-table/`._
 
 ## USP
 
