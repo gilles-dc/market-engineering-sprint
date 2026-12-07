@@ -9,6 +9,8 @@ AI skills for the Market Engineering Sprint, by Gilles De Clerck and Cristóbal 
 | `mes-problem` | Day 1. The problem statement: WHAT goes wrong for the customer and how big it is, WHY today's solutions leave it open, then five versions to choose from. |
 | `mes-from-to` | Day 1. The FROM–TO table: the customer's world today against the world with the product, one sourced number per cell, and the row that leads the story. |
 | `mes-why-now` | Day 1. Why now: what is changing that makes the problem urgent or newly solvable, each change dated and sourced, why nobody solved it before, and where it goes next year. |
+| `mes-value-proposition` | Day 2. The value proposition statement: what gets better for the customer, quantified, and how the product does it, built from the TO column of the FROM–TO table and checked against the problem statement. |
+| `mes-category-definition` | Day 2. The category in 2, 3 and 4 words: starts from the category the buyer already knows and narrows it until one term names the startup's own space, with who uses each term and how much it is searched. |
 
 The skills of later sprint days are added here on their day.
 

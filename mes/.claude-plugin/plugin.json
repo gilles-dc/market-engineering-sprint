@@ -1,7 +1,7 @@
 {
   "name": "mes",
   "displayName": "Market Engineering Sprint",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Gilles De Clerck and Cristobal Alonso's Market Engineering Sprint as AI skills. A front door writes the startup's master document; each exercise then runs step by step, researches its own part, shows the founder how to sharpen the result, and guides them on a page.",
   "author": {
     "name": "Gilles De Clerck",

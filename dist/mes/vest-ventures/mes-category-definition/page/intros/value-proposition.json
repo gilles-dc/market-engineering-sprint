@@ -1,0 +1,134 @@
+{
+  "type": "intro",
+  "eyebrow": "Value proposition · Start",
+  "title": "Your value proposition statement",
+  "sub": "Two or three sentences that tell an investor what gets better for your customer, by how much, and how your product does it. It answers your problem statement.",
+  "inputs": [
+    {
+      "label": "Your problem statement",
+      "note": "the problem the value answers"
+    },
+    {
+      "label": "Your FROM–TO table",
+      "note": "the TO column: what changes, with numbers"
+    },
+    {
+      "label": "Your ICP",
+      "note": "who it is for"
+    },
+    {
+      "label": "Your website and deck",
+      "note": "how the product works"
+    },
+    {
+      "label": "Your draft",
+      "note": "if you have one: we start from your words"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Your draft",
+      "line": "I check it against what investors look for",
+      "optional": true
+    },
+    {
+      "name": "VALUE",
+      "line": "Who it's for, what gets better, by how much, and the proof"
+    },
+    {
+      "name": "MECHANISM",
+      "line": "What the product does, why it works where others don't, what it replaces"
+    },
+    {
+      "name": "Statement",
+      "line": "Five versions, my pick, the checks"
+    },
+    {
+      "name": "Check",
+      "line": "Against your problem statement and FROM–TO table; how to sharpen it"
+    }
+  ],
+  "outputs": [
+    {
+      "label": "Your value proposition statement",
+      "note": "under 80 words, ready for your Google Doc"
+    },
+    {
+      "label": "Its sources",
+      "note": "every number with where it comes from"
+    },
+    {
+      "label": "How to sharpen it",
+      "note": "the results worth pulling this week"
+    },
+    {
+      "label": "This page",
+      "note": "every step, to come back to"
+    }
+  ],
+  "example": {
+    "label": "What good looks like",
+    "cap": "Well-known startups and past sprint teams. The product comes first, with what it does for the customer",
+    "table": {
+      "narrowFirst": true,
+      "cols": [
+        "Startup",
+        "Value proposition"
+      ],
+      "rows": [
+        [
+          "Webflow",
+          "Webflow lets marketing teams build and change their own website in minutes, without a developer. Plug-and-play building blocks replace hand-written code."
+        ],
+        [
+          "Robinhood",
+          "Robinhood lets anyone trade stocks with no fees and no minimum balance. Its app invests instantly and replaces the broker's commission."
+        ],
+        [
+          "Identity security, B2B",
+          "The startup lets mid-sized European banks and insurers stop resetting staff accounts by phone: each employee's key is rebuilt from an ordinary image on their phone or PC. Staff recover without calling anyone, cutting reset costs by about 80%."
+        ],
+        [
+          "Compliance AI, B2B",
+          "The startup lets mid-sized European banks check business clients at up to a tenth of today's cost: its AI drafts each KYC file for an analyst to sign off, on the bank's own servers."
+        ],
+        [
+          "Music royalties, creators",
+          "The startup lets independent songwriters collect the royalties other societies hold for their songs. Each song is entered once and registered in over 100 countries, replacing an administrator's fifth of every royalty."
+        ],
+        [
+          "EV charging, B2B",
+          "The startup's software gets small installers running charging points in under five minutes. It is self-service, works with any charger brand and replaces a €20,000+ rollout."
+        ],
+        [
+          "Employee health, B2B",
+          "The startup cuts short-term sick leave by up to 20% with personal health mentors, adopted eight times more than wellness apps."
+        ]
+      ]
+    }
+  },
+  "roles": {
+    "me": [
+      "Turn your FROM–TO table into the value, with the numbers",
+      "Put the mechanism in plain words",
+      "Draft five versions and run the checks"
+    ],
+    "you": [
+      "Bring your own results: what customers saved or gained",
+      "Explain how the product works, in your words",
+      "Pick the version and approve it"
+    ]
+  },
+  "legend": [
+    "GUESS = my estimate: check it and give me yours",
+    "UNVERIFIED = a fact I know but couldn't open a source for",
+    "Sources sit under each line and in the working file"
+  ],
+  "sharpen": {
+    "title": "Ready to start?",
+    "lead": "Paste your draft in the chat, or say \"go\" and I draft from your problem statement and table.",
+    "items": [],
+    "other": "",
+    "next": ""
+  }
+}
