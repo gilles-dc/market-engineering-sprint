@@ -1,0 +1,124 @@
+{
+  "type": "intro",
+  "eyebrow": "FROM–TO · Start",
+  "title": "Your FROM–TO table",
+  "sub": "Your customer's world today, one problem per row, against the same world with your product. The problem statement and the value proposition are built from it.",
+  "inputs": [
+    {
+      "label": "Your ICP",
+      "note": "the table is written from their side"
+    },
+    {
+      "label": "Your deck and website",
+      "note": "every benefit you claim answers a problem"
+    },
+    {
+      "label": "Your problem statement",
+      "note": "if you wrote it first"
+    },
+    {
+      "label": "Research",
+      "note": "reports, benchmarks, prices, reviews"
+    }
+  ],
+  "steps": [
+    {
+      "name": "FROM",
+      "line": "8–12 problems your customer lives with today, each with a number"
+    },
+    {
+      "name": "TO",
+      "line": "Each problem resolved, the change in the same unit"
+    },
+    {
+      "name": "Focus",
+      "line": "The row that should lead your story"
+    },
+    {
+      "name": "Final",
+      "line": "Each row as a short claim, sources underneath; you choose which to keep"
+    },
+    {
+      "name": "Check",
+      "line": "The table checks, and against your problem statement"
+    }
+  ],
+  "outputs": [
+    {
+      "label": "Your final table",
+      "note": "4–6 rows, ready for your Google Doc"
+    },
+    {
+      "label": "Its sources",
+      "note": "under every cell"
+    },
+    {
+      "label": "How to sharpen it",
+      "note": "the guesses worth checking this week"
+    },
+    {
+      "label": "This page",
+      "note": "every step, to come back to"
+    }
+  ],
+  "example": {
+    "label": "What good looks like",
+    "cap": "Rows from past sprint teams and well-known startups",
+    "table": {
+      "cols": [
+        "From · today",
+        "To · with the product"
+      ],
+      "rows": [
+        [
+          "Royalties take 12–36 months to reach the songwriter.",
+          "Royalties paid in under 6 months."
+        ],
+        [
+          "Spend 3 hours every week reconciling invoices by hand.",
+          "Invoices reconciled automatically in 15 minutes a week."
+        ],
+        [
+          "Contract out website builds for €5k+ because I can't code.",
+          "Build your own website in 15 minutes, no code."
+        ],
+        [
+          "Onboarding a new client takes 2 weeks of back-and-forth.",
+          "Clients onboarded in 1 day."
+        ],
+        [
+          "Lose €400 a month to exchange fees I can't avoid.",
+          "Spend abroad at the real exchange rate, €0 in fees."
+        ],
+        [
+          "Pay €35 for a delivery every time I have no dinner plan.",
+          "A meal plan ready every morning: cook for €5 instead."
+        ]
+      ]
+    }
+  },
+  "roles": {
+    "me": [
+      "Research the problems and the numbers",
+      "Resolve every row in the same unit",
+      "Write the final claims and suggest which rows to keep"
+    ],
+    "you": [
+      "Bring your own numbers and what customers tell you",
+      "Choose the rows that tell your story",
+      "Correct what I got wrong and approve"
+    ]
+  },
+  "legend": [
+    "GUESS = my estimate: check it and give me yours",
+    "UNVERIFIED = a fact I know but couldn't open a source for",
+    "Sources sit under each cell and in the working file"
+  ],
+  "sharpen": {
+    "title": "Ready to start?",
+    "lead": "Say \"go\" in the chat and I draft the FROM column.",
+    "items": [],
+    "other": "",
+    "next": ""
+  }
+}

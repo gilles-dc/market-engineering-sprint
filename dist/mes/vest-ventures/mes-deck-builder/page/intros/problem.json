@@ -1,0 +1,126 @@
+{
+  "type": "intro",
+  "eyebrow": "Problem · Start",
+  "title": "Your problem statement",
+  "sub": "Two to four sentences that tell an investor who has the problem, how big it is, and why nobody has solved it yet. It opens your storyline.",
+  "inputs": [
+    {
+      "label": "Your ICP",
+      "note": "who has the problem"
+    },
+    {
+      "label": "Your FROM–TO table",
+      "note": "if you built it first: the problems, with numbers"
+    },
+    {
+      "label": "Your deck and website",
+      "note": "what you say you solve"
+    },
+    {
+      "label": "Your draft",
+      "note": "if you have one: we start from your words"
+    },
+    {
+      "label": "Research",
+      "note": "reports, benchmarks, prices, reviews"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Your draft",
+      "line": "I check it against what investors look for",
+      "optional": true
+    },
+    {
+      "name": "WHAT",
+      "line": "Who has the problem, what it costs one customer (cost × how often), the status quo"
+    },
+    {
+      "name": "WHY",
+      "line": "Why today's solutions fall short and what blocks the fix"
+    },
+    {
+      "name": "Statement",
+      "line": "Five versions, my pick, the checks"
+    },
+    {
+      "name": "Check",
+      "line": "Against your FROM–TO table, or how to sharpen it"
+    }
+  ],
+  "outputs": [
+    {
+      "label": "Your problem statement",
+      "note": "under 70 words, ready for your Google Doc"
+    },
+    {
+      "label": "Its sources",
+      "note": "every number with where it comes from"
+    },
+    {
+      "label": "How to sharpen it",
+      "note": "the guesses worth checking this week"
+    },
+    {
+      "label": "This page",
+      "note": "every step, to come back to"
+    }
+  ],
+  "example": {
+    "label": "What good looks like",
+    "cap": "Past sprint teams and well-known startups",
+    "table": {
+      "narrowFirst": true,
+      "cols": [
+        "Sector",
+        "Problem statement"
+      ],
+      "rows": [
+        [
+          "EV charging (B2B)",
+          "EU regulation mandates EV charging in every non-residential building by 2027, yet about 90% of the 13.5M stations deployed today run with no management software. Small EV charging businesses (5–30 employees) win the wiring job but can't offer the software their clients expect, because OEM tools are brand-locked and enterprise platforms price out anyone under 200 charge points."
+        ],
+        [
+          "Dental logistics (B2B)",
+          "Dental distributors and labs run urgent deliveries through calls, WhatsApp and ad hoc courier bookings, while clinics keep low stock. One late delivery can delay a procedure and put up to €300 of clinic production at risk, and coordination costs €8k–€17k a year."
+        ],
+        [
+          "SaaS onboarding (B2B)",
+          "B2B SaaS companies (ACV under €30k) lose about 8% of revenue because 55% of new users quit before value. Onboarding tours are generic and break with product updates, and human-led onboarding can't scale past a few big accounts."
+        ],
+        [
+          "Employee health (B2B)",
+          "Employees take an average of 13 sick days a year, even though their companies already pay for medical care. The solutions in place are reactive, with hard-to-prove ROI, and several EU countries now leave sick-leave costs to employers."
+        ],
+        [
+          "Revolut (consumer)",
+          "Sending money abroad or spending in foreign currencies means hidden exchange fees, slow transfers and juggling several bank accounts, because traditional banks profit from the opacity of cross-border transactions and have no incentive to make them cheaper or faster."
+        ]
+      ]
+    }
+  },
+  "roles": {
+    "me": [
+      "Research every claim and put a number on it",
+      "Replace vague words with numbers or the concrete thing",
+      "Draft the boxes, five versions and the checks"
+    ],
+    "you": [
+      "Bring your own numbers and what customers tell you",
+      "Correct what I got wrong",
+      "Pick the version and approve it"
+    ]
+  },
+  "legend": [
+    "GUESS = my estimate: check it and give me yours",
+    "UNVERIFIED = a fact I know but couldn't open a source for",
+    "Sources sit under each line and in the working file"
+  ],
+  "sharpen": {
+    "title": "Ready to start?",
+    "lead": "Paste your draft in the chat, or say \"go\" and I draft from your ICP.",
+    "items": [],
+    "other": "",
+    "next": ""
+  }
+}

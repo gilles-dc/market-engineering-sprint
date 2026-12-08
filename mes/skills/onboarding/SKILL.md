@@ -93,7 +93,7 @@ If the founder brings feedback from a session on an earlier exercise, send them 
 | Day 3 | Competitive matrix | `competitive-matrix` | Competitive matrix |
 | Day 3 | Market size | `market-sizing` | Market size |
 | Day 3 | USP | `usp` | USP |
-| Final | Investor storyline | `investor-storyline` | Storyline |
+| Day 4 | Investor deck | `deck-builder` | Storyline |
 
 If a skill isn't installed yet, say so and ask for the exercise brief from the kickoff. Never invent a method for it.
 

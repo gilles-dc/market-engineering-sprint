@@ -15,6 +15,7 @@ AI skills for the Market Engineering Sprint, by Gilles De Clerck and Cristóbal 
 | `mes-competitive-matrix` | Day 3. The competitive matrix: takes two axes from the competitor table, places every competitor on them, and finds the startup's corner. |
 | `mes-market-sizing` | Day 3. The market size: TAM, SAM and SOM for 2027 and 2030, top-down from the market and bottom-up from the startup's own customers, price and sales model, then compares the two routes. |
 | `mes-usp` | Day 3. The USP: reads it off the competitor table and matrix, placing the startup in its category and market, then naming the corner where it stands out. |
+| `mes-deck-builder` | Day 4. The investor deck: puts every approved exercise in one deck in the startup's own colours, fonts and logo, pulls the key numbers out large, shows a preview of every slide, and writes an editable .pptx for PowerPoint, Keynote or Google Slides. |
 
 The skills of later sprint days are added here on their day.
 

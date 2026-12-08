@@ -66,4 +66,4 @@ _Filled by `usp`. Notes: `mes/usp/`._
 
 ## Storyline
 
-_Filled by `investor-storyline`. Notes: `mes/investor-storyline/`._
+_Filled by `deck-builder`. Files: `mes/deck-builder/`._
