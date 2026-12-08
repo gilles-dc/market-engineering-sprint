@@ -1,0 +1,100 @@
+{
+  "type": "intro",
+  "eyebrow": "USP · Start",
+  "title": "Your USP",
+  "sub": "The one thing only you do that your buyers value, in two sentences. It is read from your competitor table and matrix: your category and your customer first, then the corner where you stand out, against whom, and what the customer gets.",
+  "inputs": [
+    {
+      "label": "Your competitor table",
+      "note": "the rows only your column wins"
+    },
+    {
+      "label": "Your competitive matrix",
+      "note": "your corner: where your two axes meet"
+    },
+    {
+      "label": "Your category",
+      "note": "what you are, word for word"
+    },
+    {
+      "label": "Your ICP",
+      "note": "who you are the best fit for"
+    },
+    {
+      "label": "Your value proposition",
+      "note": "the outcome for the customer, with its number"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Statement",
+      "line": "Your category, customer, corner, alternatives and outcome, read from your earlier work; three versions; I suggest one, you choose"
+    },
+    {
+      "name": "Check",
+      "line": "Against your competitor table, matrix, category and ICP"
+    }
+  ],
+  "outputs": [
+    {
+      "label": "Your USP",
+      "note": "two sentences, the first in bold, ready for your Google Doc"
+    },
+    {
+      "label": "Its sources",
+      "note": "where every part comes from"
+    },
+    {
+      "label": "This page",
+      "note": "every step, to come back to"
+    }
+  ],
+  "example": {
+    "label": "What good looks like",
+    "cap": "The coaches' rewrites of past sprint teams' USPs",
+    "table": {
+      "cols": [
+        "Startup",
+        "The USP"
+      ],
+      "rows": [
+        [
+          "Conversion software for furniture webshops",
+          "[Startup] is the only CRO platform built for furniture ecommerce. It turns complex product configurations into high-converting product pages that plug into any existing webshop, delivering up to 330% sales growth."
+        ],
+        [
+          "RISC-V processor IP",
+          "[Startup] is the only RISC-V IP that combines high-performance and real-time capability in a single modular core. It eliminates the need to license and integrate multiple separate processors."
+        ],
+        [
+          "EV charging software",
+          "[Startup] is the self-service, brand-agnostic EV charging management platform built for installers and small operators."
+        ]
+      ]
+    }
+  },
+  "roles": {
+    "me": [
+      "Read your category, customer and corner from your earlier work",
+      "Write three versions and suggest one",
+      "Run the checks against your table and matrix"
+    ],
+    "you": [
+      "Bring a result you can prove, with its number",
+      "Choose the version",
+      "Correct what I got wrong and approve"
+    ]
+  },
+  "legend": [
+    "GUESS = my estimate: check it and give me yours",
+    "UNVERIFIED = a fact I know but couldn't open a source for",
+    "Needed from you = a number only you have"
+  ],
+  "sharpen": {
+    "title": "Ready to start?",
+    "lead": "Say \"go\" in the chat and I read your USP from your competitor work.",
+    "items": [],
+    "other": "",
+    "next": ""
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "type": "intro",
+  "eyebrow": "Why now · Start",
+  "title": "Your why-now",
+  "sub": "What is changing right now that makes your customer's problem urgent to solve, or possible to solve for the first time. An investor reads it as the answer to: why hasn't this been done already, and why will it work now?",
+  "inputs": [
+    {
+      "label": "Your problem statement",
+      "note": "the problem the why-now is about"
+    },
+    {
+      "label": "Your FROM–TO table",
+      "note": "if you built it: the problems and their numbers"
+    },
+    {
+      "label": "Your ICP",
+      "note": "whose problem it is"
+    },
+    {
+      "label": "Your website and deck",
+      "note": "what you say changed"
+    },
+    {
+      "label": "Research",
+      "note": "regulation, technology, costs, adoption, incidents"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Drivers",
+      "line": "6–10 changes that make the problem urgent or solvable now, each with its source. I mark which I'd keep and write why nobody solved it before and where it goes in a year; you choose"
+    },
+    {
+      "name": "Check",
+      "line": "The why-now checks, and against your problem statement"
+    }
+  ],
+  "outputs": [
+    {
+      "label": "Your why-now",
+      "note": "3–5 drivers, ready for your Google Doc"
+    },
+    {
+      "label": "Why not before and in a year",
+      "note": "one line each"
+    },
+    {
+      "label": "Its sources",
+      "note": "under every driver"
+    },
+    {
+      "label": "This page",
+      "note": "every step, to come back to"
+    }
+  ],
+  "example": {
+    "label": "What good looks like",
+    "cap": "Tailwinds that made companies newly possible, one per kind of change",
+    "table": {
+      "narrowFirst": true,
+      "cols": [
+        "Change",
+        "What changed",
+        "Who rode it"
+      ],
+      "rows": [
+        [
+          "Regulation",
+          "The EU adopted its privacy law, GDPR, in 2016 and gave companies until May 2018 to comply",
+          "OneTrust, founded in 2016, which sells software for complying with it"
+        ],
+        [
+          "Market behaviour",
+          "By May 2024 about one in eight US adults had taken a GLP-1 drug, and those patients are told to eat enough protein",
+          "David, with a bar that has 28 grams of protein in 150 calories"
+        ],
+        [
+          "Technology",
+          "Stationary battery packs fell to $70 a kWh in 2025, 45% lower than the year before",
+          "Base Power, which installs a large home battery and trades the stored power on the Texas grid"
+        ],
+        [
+          "Environment",
+          "War returned to Europe in 2022",
+          "Helsing, founded in Munich in 2021 to build AI software for European militaries"
+        ],
+        [
+          "Distribution",
+          "Apple opened the App Store in 2008, so a company could reach every iPhone owner without a carrier deal",
+          "Uber, WhatsApp and Instagram"
+        ]
+      ]
+    }
+  },
+  "roles": {
+    "me": [
+      "Research what changed, with dates and statistics",
+      "Separate real changes from restatements of the problem",
+      "Write the drivers, the checks and how to sharpen them"
+    ],
+    "you": [
+      "Bring what your customers say changed, and deals a change helped you win",
+      "Choose the drivers that tell your story",
+      "Correct what I got wrong and approve"
+    ]
+  },
+  "legend": [
+    "GUESS = my estimate: check it and give me yours",
+    "UNVERIFIED = a fact I know but couldn't open a source for",
+    "Sources sit under each driver and in the working file"
+  ],
+  "sharpen": {
+    "title": "Ready to start?",
+    "lead": "Say \"go\" in the chat and I research the drivers.",
+    "items": [],
+    "other": "",
+    "next": ""
+  }
+}

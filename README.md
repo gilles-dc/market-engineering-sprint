@@ -11,6 +11,10 @@ AI skills for the Market Engineering Sprint, by Gilles De Clerck and Cristóbal 
 | `mes-why-now` | Day 1. Why now: what is changing that makes the problem urgent or newly solvable, each change dated and sourced, why nobody solved it before, and where it goes next year. |
 | `mes-value-proposition` | Day 2. The value proposition statement: what gets better for the customer, quantified, and how the product does it, built from the TO column of the FROM–TO table and checked against the problem statement. |
 | `mes-category-definition` | Day 2. The category in 2, 3 and 4 words: starts from the category the buyer already knows and narrows it until one term names the startup's own space, with who uses each term and how much it is searched. |
+| `mes-competitor-table` | Day 3. The competitor table: researches the startup's competitors and the value dimensions they differ on, then builds the table with the founder, with who is best for what as the conclusion. |
+| `mes-competitive-matrix` | Day 3. The competitive matrix: takes two axes from the competitor table, places every competitor on them, and finds the startup's corner. |
+| `mes-market-sizing` | Day 3. The market size: TAM, SAM and SOM for 2027 and 2030, top-down from the market and bottom-up from the startup's own customers, price and sales model, then compares the two routes. |
+| `mes-usp` | Day 3. The USP: reads it off the competitor table and matrix, placing the startup in its category and market, then naming the corner where it stands out. |
 
 The skills of later sprint days are added here on their day.
 

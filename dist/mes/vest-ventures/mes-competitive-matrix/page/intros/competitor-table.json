@@ -1,0 +1,156 @@
+{
+  "type": "intro",
+  "eyebrow": "Competitor table · Start",
+  "title": "Your competitor table",
+  "sub": "A full picture of your market for an investor: your competitors, the value dimensions they differ on, and where you sit. This one is best for this, that one for that, and you are best for your niche.",
+  "inputs": [
+    {
+      "label": "Your category",
+      "note": "its incumbent and peers"
+    },
+    {
+      "label": "Your value proposition and FROM–TO table",
+      "note": "what your customer compares on"
+    },
+    {
+      "label": "Your ICP",
+      "note": "who must be able to use every competitor"
+    },
+    {
+      "label": "Your competitor list",
+      "note": "from your Starter, website and deck"
+    },
+    {
+      "label": "Research",
+      "note": "each competitor's own homepage, pricing and funding"
+    }
+  ],
+  "steps": [
+    {
+      "name": "Competitors",
+      "line": "Your competitors with named examples: the products built for the job, or what your customer uses instead where none exist yet. Name any you want in; you pick"
+    },
+    {
+      "name": "Rows",
+      "line": "The value dimensions they differ on: your focus, a rival's focus, or what everyone has. You pick, add or reframe"
+    },
+    {
+      "name": "Table",
+      "line": "Every cell filled and sourced, and who is best for what"
+    },
+    {
+      "name": "Slide",
+      "line": "Which rows go on your slide, with my reason for each. You pick"
+    },
+    {
+      "name": "Check",
+      "line": "The table checks, and against your category, value proposition and ICP"
+    }
+  ],
+  "outputs": [
+    {
+      "label": "Your competitor table",
+      "note": "ready for your Google Doc"
+    },
+    {
+      "label": "Who is best for what",
+      "note": "one line per column, and your niche"
+    },
+    {
+      "label": "Its sources",
+      "note": "every cell"
+    },
+    {
+      "label": "This page",
+      "note": "every step, to come back to"
+    }
+  ],
+  "example": {
+    "label": "What good looks like",
+    "cap": "Illustrative: a time-tracking tool for small design agencies, in a market with dedicated time trackers",
+    "table": {
+      "cols": [
+        "",
+        "The startup",
+        "A timer for freelancers",
+        "A suite for large agencies",
+        "A tracker for software teams"
+      ],
+      "rows": [
+        [
+          "Team time report per client",
+          "✓",
+          "– one person only",
+          "✓",
+          "~ per code repository"
+        ],
+        [
+          "Tracks time from Figma and Adobe",
+          "✓",
+          "–",
+          "–",
+          "– tracks from GitHub"
+        ],
+        [
+          "Invoices from tracked time",
+          "✓",
+          "✓",
+          "~ add-on",
+          "–"
+        ],
+        [
+          "Resource planning across projects",
+          "–",
+          "–",
+          "✓",
+          "~"
+        ],
+        [
+          "Time to set up",
+          "1 hour",
+          "Minutes",
+          "Weeks",
+          "A day"
+        ],
+        [
+          "Price per seat a month",
+          "€8",
+          "€5",
+          "€25",
+          "€10"
+        ]
+      ],
+      "facts": [
+        "",
+        "Belgium · €1.5M seed, Jun 2026",
+        "Germany · €4M Series A, Feb 2025",
+        "US · revenue $120M, 2025",
+        "Netherlands · €9M Series A, Oct 2024"
+      ]
+    }
+  },
+  "roles": {
+    "me": [
+      "Find your competitors, and read each one's own claims",
+      "Find the value dimensions they differ on, including the ones that are a rival's focus",
+      "Fill and source every cell, say who is best for what, and run the checks"
+    ],
+    "you": [
+      "Tell me who prospects compare you with, and who you lose deals to",
+      "Choose the competitors and the value dimensions",
+      "Correct what I got wrong and approve"
+    ]
+  },
+  "legend": [
+    "GUESS = my estimate: check it and give me yours",
+    "UNVERIFIED = a fact I know but couldn't open a source for",
+    "✓ offered · ~ partly · – not offered · ? not checked"
+  ],
+  "sharpen": {
+    "title": "Ready to start?",
+    "lead": "Say \"go\" in the chat. Any competitor you want in your table? Name it in the same message.",
+    "items": [],
+    "other": "",
+    "next": ""
+  }
+}
