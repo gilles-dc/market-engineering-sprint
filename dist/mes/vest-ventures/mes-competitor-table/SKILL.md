@@ -24,7 +24,7 @@ This is a wizard. **One step per turn.** Do the step, show its output, end on it
 
 | Step | You do | The founder does |
 |---|---|---|
-| 1 Competitors | Check whether products are built for this job yet; research the competitors with named examples; suggest a diverse set | Names any they want in, picks the competitors |
+| 1 Competitors | Check whether products are built for this job yet; research every alternative this customer could consider, with named examples; mark your picks | Names any they want in, picks the competitors |
 | 2 Rows | List the value dimensions the alternatives differ on; mark each as your focus, the focus of a named rival, or everyone has it; suggest which to keep | Picks, adds or reframes rows |
 | 3 Table | Fill every cell, plus each competitor's facts; say who is best for what | Edits cells |
 | 4 Slide | Suggest which rows go on the slide, with the reason for each | Picks the slide rows |
@@ -32,19 +32,21 @@ This is a wizard. **One step per turn.** Do the step, show its output, end on it
 
 **When the founder replies:** apply their choice and edits, show only what changed, save, then draft the next step in the same turn and stop on its question. A reply that starts "Back to <step>:" changes an answered step: apply it there, redo the steps after it that rest on it, say in one line what moved, and stop on the question of the step that was waiting. "Next" or "ok" means your suggestion stands. "Pause" means save and stop.
 
-**Research budgets.** Step 1: about six minutes, at most sixteen searches or page reads. Step 2: at most ten. Step 3: at most sixteen. Step 4: none. Step 5: at most four page reads. Failed reads count. Log every search and source in `mes/competitor-table/working.md`.
+**Research budgets.** Step 1 is the real research of this skill: at most forty searches or page reads, and it is done only when every region of the market's geography (step 1) has been searched and the best-funded start-ups on this job worldwide are on the list. Step 2: at most ten. Step 3: at most sixteen. Step 4: none. Step 5: at most four page reads. Failed reads count. Log every search and source in `mes/competitor-table/working.md`.
 
 **Saving and resuming.** After each step, update the first line of `working.md`: `Progress: Competitors ✓ · next: Rows`. While a step waits for the founder, keep it word for word under "Waiting".
 
 ## Opening
 
-Read `mes/startup.md` first (also check the project root, the Project's files, or a file attached to the conversation): the Starter (its competitor list above all), the ICP, the Problem statement, the FROM–TO table, the Value proposition and the Category. If it doesn't exist, ask the founder to run `/mes-onboarding`, and stop. Without an ICP or a Category, say in one line that the table gets sharper once they exist, and take the customer from the material, marked GUESS.
+Read `mes/startup.md` first (also check the project root, the Project's files, or a file attached to the conversation): the Starter (its competitor list above all), the ICP, the Problem statement, the FROM–TO table, the Value proposition, the Category and, when it exists, the Market size. If it doesn't exist, ask the founder to run `/mes-onboarding`, and stop. Without an ICP or a Category, say in one line that the table gets sharper once they exist, and take the customer from the material, marked GUESS.
 
 **Read the startup's own website** (the address in the Starter): it is the founder's material, not research. If it doesn't load, say so in one line.
 
 **Two-sided marketplace:** one table per buyer side. Ask which side, starting with the side the startup must win first.
 
-Then open with a few lines: what this builds, what you're working from, and what makes it sharper (who prospects mention in a first call, deals lost and to whom). Invite the founder to name any competitor they want in the table now: those go on the list whatever the research finds.
+**The market's geography** sets where you look for competitors. It is the market's, never the ICP's: the ICP's country or city is where the startup starts, while an investor compares it with whoever does this job for this kind of customer, at home or abroad, and those players can enter the founder's markets. Take it from the Market size section (the markets of its SAM) when it exists, otherwise from the founder's answer below; with neither, the world.
+
+Then open with a few lines: what this builds, what you're working from, and what makes it sharper (who prospects mention in a first call, deals lost and to whom). **Name the market scope you will search for competitors, and where it comes from:** the markets of the SAM in the Market size section, or the founder's answer. Without a Market size section, recommend running `/mes-market-sizing` first: it settles which markets to search, and a worldwide search rarely finishes within the research budget. If the founder goes on without it, ask where they sell or plan to sell by 2030; with no answer, the scope is the world, and say so. Invite the founder to name any competitor they want in the table now: those go on the list whatever the research finds.
 
 ## Step 1: Competitors
 
@@ -53,9 +55,11 @@ First check whether products built for this job already exist for this customer.
 - **No product is built for the job yet (a new job):** the columns are what customers use instead. What they do today (by hand, an in-house team, a human service or outsourcer), general tools bent to the job (a general AI assistant, a spreadsheet, a CRM), and the products closest to the job.
 - **In between:** a workaround goes in only when this customer falls back on it today instead of the dedicated products, which the FROM–TO "resorts to" column shows.
 
-Say in one line which case this market is, and why.
+Say in one line which case this market is, and why, and in one line the geography you searched and where it comes from (your market size, the founder's answer, or the world by default).
 
-Each competitor gets:
+**Search the whole geography,** region by region where the market has its own players, in their languages, plus the best-funded start-ups on this job worldwide (funding databases, press on rounds). A list from one country, when the geography is wider, is unfinished.
+
+Each pick gets:
 - **Name:** a company, never a technology ("list competitors, not technologies"). A column can be a group of the same kind with its named examples ("Incumbents: Salesforce, HubSpot"), when they sit in the same place for this customer. Column names, cells and the who-is-best-for-what lines name things plainly, with no pronouns for the persona ("Therapist or psychiatrist", never "Her therapist").
 - **Kind:** start-up, incumbent, general tool, or what they do today.
 - **What it is, for whom,** in one line, from its own homepage.
@@ -66,11 +70,13 @@ Each competitor gets:
   - what the customer does today (in-house team, outsourcer): what it costs the customer, when known.
   Unknown is "?", never an estimate. A group column takes the facts of its named examples; the startup's own come from the Starter and deck.
 
-Take them from the competitors the founder named, the Starter's competitor list, the category's peers and incumbent, the FROM–TO "resorts to" column, and research. Keep only alternatives this customer can actually use: same customer, same market, same geography. A list without the obvious big alternative fails ("no OpenAI?"); so does a list of competitors this customer can't rely on.
+Every other find gets its name, one line on what it is and for whom, and where you found it, with no further lookups: the budget goes to covering the geography. Players of the same kind in the same region share one entry that names each of them ("Collection agencies, Nordics: Lowell, Intrum, Svea"), so every name stays on the page and the list stays short enough to scan.
 
-**Suggest a diverse set:** competitors that differ from each other in customer, features or positioning, so the table shows the whole market and not one corner of it. Mark each "I'd keep" or "I'd drop" with the reason in a few words. Four to six columns usually read best on one slide, but the market decides. Dropped names stay on the page, so the founder can bring any back.
+Take them from the competitors the founder named, the Starter's competitor list, the category's peers and incumbent, the FROM–TO "resorts to" column, and research. Keep the alternatives built for this kind of customer and this job, anywhere in the market's geography. A list without the obvious big alternative fails ("no OpenAI?"); so does a list of competitors this customer can't rely on.
 
-End with the sharpening block, then: "Which competitors go in your table? I'd keep [names]. Add, drop, or say 'next' to take mine."
+**Suggest a broad set.** Put every alternative this customer could consider for this job on the page; the test is whether this buyer would look at it when choosing. Better too many than too few: everything the research finds that does this job goes on the page, whatever its customer size, country or segment; leave a find off only when it does another job. Mark four to six as your picks for the table: ones that differ from each other in customer, features or positioning, so the table shows the whole market, each with why in a few words. The rest stay listed under "Also in the market", with no verdict. The founder picks.
+
+End with the sharpening block, then: "Which competitors go in your table? My picks: [names]. Add, swap, or say 'next' to take mine."
 
 ## Step 2: Rows
 
@@ -124,7 +130,7 @@ Open with one line on what it does: the table checks in `references/checks.md`, 
 
 Run PL1 and TB1–TB5 on the slide table and fix wording directly. Then compare:
 - the rows include the twist the Category names and the gains the value proposition promises;
-- every competitor serves the ICP's customer.
+- every competitor serves the ICP's kind of customer, within the market's geography.
 
 Show each mismatch with what you found and the proposed edit to the table. A mismatch with another section (the category, the value proposition) is flagged for the founder, never edited here. Ask: "Accept these edits, or tell me which to keep as they are." Apply only the accepted ones, then show **How to sharpen this table** (the guesses that would change it most, at most five, each with one action this week) and ask "Approve your table?" Show the table as it now stands at the bottom of the step, and write every fix back into `3-table.json`.
 
@@ -139,6 +145,7 @@ The page is `mes/competitor-table.html`. The page system sits in a `page` folder
 Steps 1, 2 and 3 end with a **Sharpen this** block: one question per GUESS, each asking for a fact only the founder holds and naming what it settles; three up front, the rest under "More to sharpen"; then "Anything else wrong or missing? Tell me in your own words." Then the step's closing question.
 
 Questions to draw from:
+- Where do you sell, or plan to sell by 2030? (Sets where I look for competitors.)
 - Who do prospects mention in a first call? Who did you lose a deal to?
 - What do your customers do today when they don't buy anything?
 - Which feature do prospects ask about first in a demo?
@@ -170,7 +177,7 @@ No file access: keep everything in the chat and output the section as one markdo
 
 ## Checks before showing a step
 
-1. Every competitor is a named company this customer can use; none obviously missing.
+1. Every competitor is a named company doing this job for this kind of customer, within the market's geography; none obviously missing, abroad included.
 2. Step 1: the columns fit the market: dedicated products where they exist, workarounds only where no product is built for the job or this customer falls back on them. From step 2 on: every row is a value dimension under a neutral label; "everyone has it" judged across all columns. Every row label passes the label test: the words its what-it-measures sentence needs are in the label.
 3. From step 2 on: at least two rows that are the focus of a rival, and several that are your focus.
 4. Every cell has a source or a mark; from step 1 on, every competitor has its country and size, or "?".

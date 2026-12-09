@@ -535,6 +535,8 @@ details.card.pick .pkb{background:var(--accent);color:var(--bg)}
 .ftr .main.nm{font-family:var(--font-head);font-weight:700;font-size:18px;line-height:1.3}
 .ftr .desc{font-size:14.5px;line-height:1.5;color:var(--text);margin-top:6px}
 .ftr.drop .desc{opacity:.6}
+.ft.neutral .ftr.drop .main{text-decoration:none}
+.ft.neutral .ftr.drop .c,.ft.neutral .ftr.drop .desc{opacity:1}
 .ftr .src{font-size:12px;color:var(--mute);margin-top:6px;line-height:1.4}
 .chain{margin-top:18px;background:var(--panel);border-radius:var(--r-l);padding:16px 22px}
 .chain ol{margin:8px 0 0;padding-left:22px;font-size:15px;line-height:1.5;color:var(--ink)}
@@ -616,10 +618,10 @@ const sec = (n, t) => { const d = el("div", "sec"); d.append(el("b", "", String(
 
 let SEL = null;
 function plain(x) { let s = String(x || ""); const m = s.match(/^\*\*([^*]+?):?\*\*/); s = m ? m[1] : s.replace(/\*\*/g, ""); s = s.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").replace(/\s*\((GUESS|UNVERIFIED|NEEDED)[^)]*\)/g, "").trim(); return s.length > 50 ? s.slice(0, 48).replace(/\s+\S*$/, "") + "…" : s; }
-function selToggle(node, key, label, keep, sl) {
+function selToggle(node, key, label, keep, sl, labs) {
   if (!SEL || !SEL.active) return;
   const it = { key, label, sug: keep, keep }; SEL.toggles.push(it);
-  const kd = el("div", "kd"), bk = el("button", "", "Keep"), bd = el("button", "no", "Drop"); bk.type = bd.type = "button"; kd.append(bk, bd);
+  const kd = el("div", "kd"), bk = el("button", "", labs ? labs[0] : "Keep"), bd = el("button", "no", labs ? labs[1] : "Drop"); bk.type = bd.type = "button"; kd.append(bk, bd);
   const set = v => { it.keep = v; node.classList.toggle("drop", !v); if (node.classList.contains("axc")) node.classList.toggle("keep", v); const sg = node.querySelector(".sug"); if (sg) sg.classList.toggle("no", !v); node.classList.toggle("mine", v !== it.sug); bk.classList.toggle("on", v); bd.classList.toggle("on", !v); selUpdate(); };
   bk.addEventListener("click", () => set(true)); bd.addEventListener("click", () => set(false)); bk.classList.toggle("on", keep); bd.classList.toggle("on", !keep);
   const host = sl && sl.closest(".sug"); if (host) host.prepend(kd); else node.append(kd);
@@ -985,7 +987,7 @@ function viewDrivers(S) {
   intro(S);
   let n = 0;
   app.append(sec(++n, S.listTitle || "What is changing"));
-  const list = el("div", "ft");
+  const list = el("div", "ft" + (S.dropLabel ? " neutral" : ""));
   const ds = S.drivers.some(d => d.suggest) ? S.drivers.slice().sort((a, b) => (a.n || 0) - (b.n || 0)) : S.drivers;
   ds.forEach((d, i) => {
     const drop = d.suggest === "drop";
@@ -998,9 +1000,9 @@ function viewDrivers(S) {
     if (d.detail) { const sm = el("div", "small"); sm.append(marked(d.detail)); c.append(sm); }
     if (d.src) { const sp = el("div", "src"); sp.append(document.createTextNode("Sources: ")); sp.append(marked(d.src)); c.append(sp); }
     row.append(c);
-    if (d.suggest) { const sg = el("div", "sug" + (drop ? " no" : "")); const lab = S.decided ? (drop ? "Left out" : "Kept") : (drop ? "I'd drop" : "I'd keep"); const w = el("div", "sw"); w.append(el("span", "sl", lab)); if (d.why) { w.append(document.createTextNode(" · ")); w.append(marked(d.why)); } sg.append(w); if (d.origin) { const o = el("div", "so"); o.append(document.createTextNode("Found in: ")); o.append(marked(d.origin)); sg.append(o); } row.append(sg); }
+    if (d.suggest) { const sg = el("div", "sug" + (drop ? " no" : "")); const lab = S.decided ? (drop ? (S.dropDone || "Left out") : (S.keepDone || "Kept")) : (drop ? (S.dropLabel || "I'd drop") : (S.keepLabel || "I'd keep")); const w = el("div", "sw"); w.append(el("span", "sl", lab)); if (d.why) { w.append(document.createTextNode(" · ")); w.append(marked(d.why)); } sg.append(w); if (d.origin) { const o = el("div", "so"); o.append(document.createTextNode("Found in: ")); o.append(marked(d.origin)); sg.append(o); } row.append(sg); }
     list.append(row);
-    if (d.suggest) selToggle(row, d.n || i + 1, (d.n || i + 1) + " " + plain(d.claim), !drop, row.querySelector(".sl"));
+    if (d.suggest) selToggle(row, d.n || i + 1, (d.n || i + 1) + " " + plain(d.claim), !drop, row.querySelector(".sl"), S.dropLabel ? ["In the table", "Not in the table"] : null);
   });
   app.append(list);
   if (S.lines && S.lines.length) { app.append(sec(++n, S.linesTitle || "In one line each")); const ck = el("div", "chk"); S.lines.forEach(l => ck.append(lineRow(l))); app.append(ck); }

@@ -4,7 +4,7 @@ Built from the coaches' comments on past sprint teams and the method's slides. T
 
 ## The competitors
 
-**PL1. The competitors this customer can actually choose: named companies, different from each other, none obviously missing.** Where products are built for this job, those are the columns: start-ups and incumbents that differ in customer, features or positioning. Workarounds (by hand, an in-house team, general tools) go in only where no product is built for the job yet, or where this customer falls back on them today. Competitors that serve another market or geography don't count.
+**PL1. The competitors for this customer's job: named companies, different from each other, none obviously missing.** Where products are built for this job, those are the columns: start-ups and incumbents that differ in customer, features or positioning. Workarounds (by hand, an in-house team, general tools) go in only where no product is built for the job yet, or where this customer falls back on them today. Competitors that serve another kind of customer or another job don't count; a rival in another country counts when it does this job for this kind of customer within the market's geography.
 "List competitors, not technologies." "You shouldn't compare yourselves to alternatives that [your customers] can't rely on." "Are all of these focusing on your same market in terms of geography, industry and ICP?" "No OpenAI?"
 
 ## The table

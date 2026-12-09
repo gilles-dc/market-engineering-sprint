@@ -17,6 +17,10 @@
       "note": "who must be able to use every competitor"
     },
     {
+      "label": "Your market size",
+      "note": "the markets I search for competitors; run it first"
+    },
+    {
       "label": "Your competitor list",
       "note": "from your Starter, website and deck"
     },
@@ -28,7 +32,7 @@
   "steps": [
     {
       "name": "Competitors",
-      "line": "Your competitors with named examples: the products built for the job, or what your customer uses instead where none exist yet. Name any you want in; you pick"
+      "line": "Every alternative your customer could consider: the products built for the job, or what your customer uses instead where none exist yet. I mark my picks; you choose"
     },
     {
       "name": "Rows",
