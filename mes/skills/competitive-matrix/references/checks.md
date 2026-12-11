@@ -2,7 +2,7 @@
 
 Built from the coaches' comments on past sprint teams and the method's slides. The quotes are the coaches' own words. Run them on every draft before you show it, and in full at the check.
 
-**MX1. Both ends of each axis are named, in one to three words, as properties of the product, in the market's own words.** Read alone, an investor knows what each end means. An axis is a pair of opposites, never one label with an arrow, and never a pair of customer types.
+**MX1. Both ends of each axis are named, in one to three words, as properties of the product, in the market's own words.** Read alone, an investor knows what each end means. An axis is a pair of opposites, never one label with an arrow, and never a pair of customer types. An end may name the concept that groups several features, or a single feature, as long as the axis reads without contradiction.
 "Also you need to name the other sides of the axis to point out the difference." "Name both sides of the axes, and that exercise may cause you to rethink the axes as well."
 
 **MX2. Every end of every axis is a position some customers choose.** Each end serves a different kind of customer; being built for one end makes a product a weaker fit for the other. An axis that reads as better and worse has not found the customers behind it.
@@ -26,6 +26,5 @@ Built from the coaches' comments on past sprint teams and the method's slides. T
 |---|---|---|
 | Axis | "Low cost ↔ High cost" with the startup top-right | "Proprietary solution ↔ Open-source platform" |
 | Axis | "More convenient ↔ Less convenient" | "Non-technical users ↔ Developer-first" |
-| Axis | "Transparency (speed, scalability, automation)" | One concept: "Time to a decision" |
-| Ends | "Compliance team of a few analysts at a fintech ↔ Financial-crime department of a large bank" | "Agentic ↔ Manual" |
+| Axis | "Transparency (speed, scalability, automation)" | One concept: "Time to a decision" || Ends | "Compliance team of a few analysts at a fintech ↔ Financial-crime department of a large bank" | "Agentic ↔ Manual" |
 | Position | Best on both axes, the other corners empty | The best at combining its two positions, for its niche; a peer may share the quadrant |

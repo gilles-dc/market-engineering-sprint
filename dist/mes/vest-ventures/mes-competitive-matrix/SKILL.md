@@ -52,7 +52,8 @@ Then open with a few lines: what this builds, that it works from their approved 
 
 Each axis is a **property of the product**, the thing that makes it a better fit for one customer than another. Never the customer itself: "fintech team ↔ bank department" names customers; "light set-up ↔ full integration project" names what makes each fit them.
 
-- **Both ends in the market's own words, the fewest that say it,** never a phrase you made up or a reference to the persona, one to three each, usually adjectives: "Agentic ↔ Manual", "In-house ↔ Outsourced", "Fixed all-in ↔ Variable", "Generalist ↔ Specialist", "US rules ↔ UK/EU rules". Each end is a position some customers choose; neither is better.
+- **An end can name the concept that groups several features ("Episodic ↔ Continuous") or a single feature,** as long as the axis reads without contradiction; the features go in the bullets as evidence.
+- **Both ends in words the market uses, the fewest that say it,** never a phrase you made up or a reference to the persona, one to three each, usually adjectives: "Agentic ↔ Manual", "In-house ↔ Outsourced", "Fixed all-in ↔ Variable", "Generalist ↔ Specialist", "US rules ↔ UK/EU rules". Each end is a position some customers choose; neither is better.
 - **One concept,** never a yes/no.
 - **Under it, three short bullets:**
   - where the startup sits, and who sits near it;

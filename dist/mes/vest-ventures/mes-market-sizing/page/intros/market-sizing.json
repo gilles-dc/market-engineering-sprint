@@ -20,7 +20,7 @@
  "steps": [
   {
    "name": "Your numbers",
-   "line": "Every assumption your market size rests on, laid out for your business model. Your customers by the end of 2027 and what one pays a year are yours alone: they stay open until you give them. The rest I propose from your deck, your site and benchmarks. You fill the open lines and correct my proposals"
+   "line": "Every assumption your market size rests on, laid out for your business model. Your customers at the end of this year (next year if you start in the last quarter) and what one pays a year are yours alone: they stay open until you give them. The rest I propose from your deck, your site and benchmarks. You fill the open lines and correct my proposals"
   },
   {
    "name": "Market",
@@ -32,11 +32,15 @@
   },
   {
    "name": "Bottom-up",
-   "line": "The growth of the best quarter of startups, refined year by year by what you can deliver: your sellers or sign-ups, your markets as they open. You change any driver"
+   "line": "Three growth scenarios for your business type, conservative, realistic and ambitious, each refined year by year by what you can deliver: the people selling or the sign-ups it takes, your markets as they open. You change any driver"
   },
   {
    "name": "Compare",
-   "line": "Both routes side by side, every difference explained, the customers a month each takes, and whether the market is big enough. You pick the numbers for your slide"
+   "line": "Both routes side by side, every difference explained, the customers a month each takes, and whether the market is big enough. You change any input"
+  },
+  {
+   "name": "Your SOM",
+   "line": "The three scenarios side by side: the growth rates, the people selling or sign-ups, and what each costs against your round. You check the growth rates and the selling, and pick the SOM for your slide"
   },
   {
    "name": "Check",
@@ -46,7 +50,7 @@
  "outputs": [
   {
    "label": "TAM, SAM and SOM",
-   "note": "in euros for 2027 and 2030, who is in each circle"
+   "note": "in euros for this year and three years out, who is in each circle"
   },
   {
    "label": "Your SOM in customers",

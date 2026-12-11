@@ -1,6 +1,6 @@
 ---
 name: mes-usp
-description: USP exercise of the Market Engineering Sprint (Day 3, the last exercise). Writes the startup's unique selling proposition as a reading of its competitor table and competitive matrix. It places the startup in its category and market, then names where it stands out: the corner where its two matrix axes meet, backed by the table rows no alternative matches, set against those alternatives, with the outcome for the customer. Three versions in the form "[Startup] is the only [category] that … for …", one picked, then checked against the table, matrix, category and ICP. Reads mes/startup.md, keeps notes in mes/usp/, shows every step on a page, mes/usp.html. Use when a founder writes, sharpens or checks their USP.
+description: USP exercise of the Market Engineering Sprint (Day 3, the last exercise). Writes the startup's unique selling proposition as a reading of its competitor table and competitive matrix. It places the startup in its category and market, then names where it stands out: the corner where its two matrix axes meet, backed by the table rows no alternative matches, set against those alternatives, with the outcome for the customer. Three versions in the form "[Startup] is the [category] that … for …", one picked, then checked against the table, matrix, category and ICP. Reads mes/startup.md, keeps notes in mes/usp/, shows every step on a page, mes/usp.html. Use when a founder writes, sharpens or checks their USP.
 ---
 
 # USP: where you stand out, read from your competitor work
@@ -11,7 +11,7 @@ What is unique is the corner: the combination of the two axis ends. Each end alo
 
 It reads in a fixed order. First it places the startup: its category, and the market and customer it serves. Then it says where the startup stands out, which is its corner of the matrix, and against whom. Then it gives the outcome. Investors read it as the line that tells them why this startup wins its slice. Buyers read it as the reason to pick it over what they use now.
 
-The form, from the coaches' rewrites (`references/examples.md`): "[Startup] is the only [category] that [does what its corner combines] for [customer]." A second sentence says how it does it, against which alternatives, and with what result. Spirit over formula: the order and the content hold, and the wording follows the startup.
+The form, from the coaches' rewrites (`references/examples.md`): "[Startup] is the [category] that [does what its corner combines] for [customer]." A second sentence says how it does it, against which alternatives, and with what result. Spirit over formula: the order and the content hold, and the wording follows the startup.
 
 ## How this skill divides the work
 
@@ -56,10 +56,10 @@ Then open with a few lines: what this builds, the earlier work it reads from, an
 **An edge is weak** when another player also holds the same combination, when it is a lower price, or when it is a company fact (where the company is registered, its team, its funding). Say so in the reading. A pricing model the customer feels can be an axis end (keeps every royalty; pays per seat instead of per company), written as what the customer keeps or avoids, never as a price figure.
 
 **Three versions,** each two sentences at most and about 55 words (60 at most), on the same reading and in the same order: category and customer first, then where it stands out.
-- **Version 1** follows the form: "[Startup] is the only [category] that [the corner, in plain words] for [customer]." The second sentence says how, against which alternatives, and the outcome.
+- **Version 1** follows the form: "[Startup] is the [category] that [the corner, in plain words] for [customer]." The second sentence says how, against which alternatives, and the outcome.
 - **Versions 2 and 3** keep that order and vary the rest: say the corner in other words, or build the second sentence around the alternatives the customer no longer needs.
 
-Every version names the category (when the term reads as an activity, add the noun the buyer buys: "the only agentic KYB review automation platform"), places the startup in it before saying where it stands out, and holds together if the second sentence is cut: the first sentence alone is the USP. Recommend one and say why in one line.
+Every version names the category (when the term reads as an activity, add the noun the buyer buys: "the agentic KYB review automation platform"), places the startup in it before saying where it stands out, and holds together if the second sentence is cut: the first sentence alone is the USP. Recommend one and say why in one line.
 
 Under the versions, list the sources: each claim or number, then where it comes from and its mark, one line each; the founder's own work is named by where it lives (your competitor table, row "Built for"; your matrix, across axis; your value proposition), with no year.
 

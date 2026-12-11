@@ -47,7 +47,7 @@ Write `mes/deck-builder/deck.json` by `references/deck-spec.md`. The default ord
 | 7 | Competition | `table` | the competitor table: the rows behind the matrix axes and the rows the startup wins, 4–6 rows; every column, up to 7. A row where a rival's cell is "?" stays a claim, not a win: say so in the notes |
 | 8 | Competitive matrix | `matrix` | both axes, every player, the corner sentence |
 | 9 | USP | `usp` | both sentences |
-| 10 | Market size | `market` | TAM, SAM and SOM for 2030, the 2027 value as the sub line where there is one; who is in each; the SOM in customers |
+| 10 | Market size | `market` | TAM, SAM and SOM for the market size's SOM year, the base-year value as the sub line where there is one; who is in each; the SOM in customers |
 | 11 | Business model and traction | `bullets` | the Starter and their investor deck: how it charges, stage, customers named; only facts they gave |
 | 12 | Close | `close` | the category and the USP in one line, the website |
 

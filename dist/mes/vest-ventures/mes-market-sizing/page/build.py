@@ -34,7 +34,7 @@ EX = {
     "competitive-matrix": {"label": "Competitive matrix", "steps": os.path.join(page, "competitive-matrix", "steps"),
                            "names": ["Axes", "Matrix", "Check"]},
     "market-sizing": {"label": "Market size", "steps": os.path.join(page, "market-sizing", "steps"),
-                      "names": ["Your numbers", "Market", "Top-down", "Bottom-up", "Compare", "Check"]},
+                      "names": ["Your numbers", "Market", "Top-down", "Bottom-up", "Compare", "Your SOM", "Check"]},
     "competitor-table": {"label": "Competitor table", "steps": os.path.join(page, "competitor-table", "steps"),
                          "names": ["Competitors", "Rows", "Table", "Slide", "Check"]},
     "usp": {"label": "USP", "steps": os.path.join(page, "usp", "steps"),

@@ -308,14 +308,14 @@ Same types as Problem: steps 1 (VALUE) and 2 (MECHANISM) are `dimension` steps, 
 
 ## Market size steps
 
-| Market size | `mes/page/market-sizing/steps/` (`1-numbers.json`, `2-market.json`, `3-top-down.json`, `4-bottom-up.json`, `5-compare.json`, `6-check.json`, `7-export.json`) | `python3 build.py <mes> market-sizing` | `mes/market-sizing.html` |
+| Market size | `mes/page/market-sizing/steps/` (`1-numbers.json`, `2-market.json`, `3-top-down.json`, `4-bottom-up.json`, `5-compare.json`, `6-your-som.json`, `7-check.json`, `8-export.json`) | `python3 build.py <mes> market-sizing` | `mes/market-sizing.html` |
 
-Steps 1–5 use the `sizing` type: every number the result rests on is a lever the founder can change on the page.
+Steps 1–6 use the `sizing` type: every number the result rests on is a lever the founder can change on the page.
 
 ```json
 {
   "type": "sizing",
-  "eyebrow": "Market size · Step 2 of 6",
+  "eyebrow": "Market size · Step 2 of 7",
   "title": "<the step's result in one line>",
   "sub": "<optional>",
   "blocks": [

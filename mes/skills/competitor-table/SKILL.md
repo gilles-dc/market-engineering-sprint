@@ -46,7 +46,7 @@ Read `mes/startup.md` first (also check the project root, the Project's files, o
 
 **The market's geography** sets where you look for competitors. It is the market's, never the ICP's: the ICP's country or city is where the startup starts, while an investor compares it with whoever does this job for this kind of customer, at home or abroad, and those players can enter the founder's markets. Take it from the Market size section (the markets of its SAM) when it exists, otherwise from the founder's answer below; with neither, the world.
 
-Then open with a few lines: what this builds, what you're working from, and what makes it sharper (who prospects mention in a first call, deals lost and to whom). **Name the market scope you will search for competitors, and where it comes from:** the markets of the SAM in the Market size section, or the founder's answer. Without a Market size section, recommend running `/mes:market-sizing` first: it settles which markets to search, and a worldwide search rarely finishes within the research budget. If the founder goes on without it, ask where they sell or plan to sell by 2030; with no answer, the scope is the world, and say so. Invite the founder to name any competitor they want in the table now: those go on the list whatever the research finds.
+Then open with a few lines: what this builds, what you're working from, and what makes it sharper (who prospects mention in a first call, deals lost and to whom). **Name the market scope you will search for competitors, and where it comes from:** the markets of the SAM in the Market size section, or the founder's answer. Without a Market size section, recommend running `/mes:market-sizing` first: it settles which markets to search, and a worldwide search rarely finishes within the research budget. If the founder goes on without it, ask where they sell or plan to sell in the next three years; with no answer, the scope is the world, and say so. Invite the founder to name any competitor they want in the table now: those go on the list whatever the research finds.
 
 ## Step 1: Competitors
 
@@ -145,7 +145,7 @@ The page is `mes/competitor-table.html`. The page system sits in a `page` folder
 Steps 1, 2 and 3 end with a **Sharpen this** block: one question per GUESS, each asking for a fact only the founder holds and naming what it settles; three up front, the rest under "More to sharpen"; then "Anything else wrong or missing? Tell me in your own words." Then the step's closing question.
 
 Questions to draw from:
-- Where do you sell, or plan to sell by 2030? (Sets where I look for competitors.)
+- Where do you sell, or plan to sell in the next three years? (Sets where I look for competitors.)
 - Who do prospects mention in a first call? Who did you lose a deal to?
 - What do your customers do today when they don't buy anything?
 - Which feature do prospects ask about first in a demo?
