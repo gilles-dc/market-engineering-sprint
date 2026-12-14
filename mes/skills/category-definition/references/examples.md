@@ -13,6 +13,17 @@ From the method's slides and past sprint teams, anonymised. They set the level: 
 | Deel | Payroll provider | Remote employment management | Paychex |
 | Superhuman | Email client | Email client for power users | Gmail |
 
+## Approved by the coaches in a past cohort
+
+Each term starts from a category buyers already know and adds the difference the value proposition sells.
+
+| Term | Known category (head) | The twist, and why it won |
+|---|---|---|
+| **disability assistance network** | disability assistance | network: one app across every chain that joins, which a chain's own app can't offer. "Announced in-person disability assistance" lost: "announced" was the founders' word. |
+| **predictive farm management** | farm management | predictive: it tells the farmer when to act before the harvest is lost. "Independent advisory" lost: "independent" says nothing a buyer can check, and "advisory" is weaker than "predictive". |
+| **dual-arm machine tending** | machine tending, a category automation buyers know | dual-arm: the robot does two-handed work single-arm robots can't. "AI" was dropped (standard for this kind of robot); "test automation" pointed to software. |
+| **patient retention clinic management** | clinic management | patient retention: what the software sells to the clinic. "Medical" was dropped as redundant next to "clinic". |
+
 ## A full grid (3D design software, from the method's slides)
 
 | 2 words | 3 words | 4 words |

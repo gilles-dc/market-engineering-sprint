@@ -44,6 +44,8 @@ This is a wizard. **One step per turn.** Do the step, show its output, end on it
 
 Read `mes/startup.md` first (also check the project root, the Project's files, or a file attached to the conversation): the Starter, Found along the way, the ICP, and every deliverable already filled, above all the Problem statement, the FROM–TO table, the Why now and the Value proposition. If it doesn't exist, ask the founder to run `/mes:onboarding`, and stop.
 
+**The category is built from the value proposition's difference:** what the product does that the alternatives don't. When the Value proposition section is empty or not yet approved, say so in one line in the opening and recommend running `/mes:value-proposition` first. If the founder goes on anyway, take the twist candidates from the website, the deck and the TO column, and mark the frame's twist GUESS.
+
 **Read the startup's own website** (the address in the Starter): the homepage and product pages, and note any category words it already uses. It is the founder's material, not research. If it doesn't load, say so in one line and work from the rest.
 
 **Two-sided marketplace:** one category per buyer side. Ask which side this run is for, starting with the side the startup must win first.
@@ -118,6 +120,7 @@ Before you write anything the founder reads, read `references/writing-rules.md` 
 
 - **Category terms are descriptive:** nouns and qualifiers a buyer would use. No marketing verbs or hype adjectives.
 - **Plain words a stranger understands** in the notes and the reason.
+- **Meet any length limit by cutting facts, never the words that make a fact readable.**
 
 ### Marking what is a prediction
 

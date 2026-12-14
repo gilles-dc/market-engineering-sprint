@@ -11,6 +11,16 @@ A strong value proposition statement has two parts:
 
 The value earns attention. The mechanism earns belief. It is the problem statement's answer: the same customer, the same problem, now solved. No marketing poetry, no feature lists: the logic of the value, plainly stated.
 
+**The anatomy.** Six lines carry both parts, in this order:
+1. **Name:** the product's name.
+2. **What it is:** its product type, a noun a stranger can picture: a digital agronomist, clinic management software, a climate-controlled dog house.
+3. **What it does for the buyer:** the outcome, in the buyer's words.
+4. **The return:** what the buyer gains, as a multiple, a payback time or a share of the problem's number ("pays for itself within a year", "returns seven times its price"), so it holds in every market the startup sells to. The product's price set against the alternative's price is no return: say what the buyer gets for the money. When the founder has no figure for the gain yet, write the line around [X] and mark it NEEDED.
+5. **The mechanism:** the concrete action the product performs, a scene a stranger can picture ("tracks each field's growth and the local weather, and messages the farmer on WhatsApp when it's time to act").
+6. **Why it beats the alternatives:** the product's own edge over what the customer uses today, stated as what the product does or is ("built for this one job, it costs a quarter of a humanoid robot", "every chain that joins appears in one app people already use"). Say why the product wins; never that the alternative is bad.
+
+The founder confirms the anatomy before any sentence is written. The statement then translates it, one line per sentence or clause.
+
 ## How this skill divides the work
 
 - **You do the heavy lifting:** the value and its numbers, the mechanism in plain words, the drafts, the checks.
@@ -25,8 +35,8 @@ This is a wizard. **One step per turn.** Do the step, show its output, end on it
 |---|---|---|
 | 0 Your draft (only if they bring one) | Run the checks on it, show what holds and what to fix | Reads, then moves on |
 | 1 VALUE | Draft who it is for, what gets better, by how much, and the proof | Sharpens, corrects or moves on |
-| 2 MECHANISM | Draft what the product does, why that works where the alternatives fail, and what it replaces | same |
-| 3 Statement | Write five versions, recommend one, run the checks on it | Picks, edits, approves |
+| 2 MECHANISM | Draft what the product does, why it beats the alternatives, and what it replaces; then the anatomy, six lines | Confirms or corrects each line of the anatomy |
+| 3 Statement | Translate the confirmed anatomy into five versions, recommend one, run the checks on it | Picks, edits, approves |
 | 4 Check | Compare the statement with the problem statement and the FROM–TO table, propose edits; how to sharpen | Accepts or rejects each edit, approves |
 
 **When the founder replies to a step:** apply their corrections, show only the lines that changed, save, then draft the next step in the same turn and stop on its question. A reply that starts "Back to <step>:" changes an answered step: apply it there, redo the steps after it that rest on it, say in one line what moved, and stop on the question of the step that was waiting. "Next", "ok" or "skip" means the draft stands. "Pause" means save and stop.
@@ -70,7 +80,7 @@ Then: "Next, I build THE VALUE and THE MECHANISM around your draft. Say 'next', 
 Draft four boxes:
 - **FOR WHOM:** the same customer as the problem statement, in a few words.
 - **WHAT GETS BETTER:** the outcomes from the TO column, the focused row first, each as what the customer can now do or no longer suffers, in plain words.
-- **HOW MUCH:** the delta for the focused outcome, before → after, in the same unit and the same buyer's logic as the problem's number (`references/quantify.md`): the risk that drops, the cost that falls, the time saved, the revenue or income kept. Then, where they exist, the deltas of one or two other kept rows.
+- **HOW MUCH:** the delta for the focused outcome, before → after, in the same unit and the same buyer's logic as the problem's number (`references/quantify.md`): the risk that drops, the cost that falls, the time saved, the revenue or income kept. Then the same delta as the return: a multiple, a payback time or a share of the problem's number. Then, where they exist, the deltas of one or two other kept rows.
 - **PROOF:** what backs the numbers: the founder's results, pilots, customers, benchmarks of the approach. Where there is none, say so and mark the number GUESS with a question to the founder. When the founder has no result of their own yet, say in one line that the statement gets much stronger with one real customer number, and ask for it in the sharpening block.
 
 ## Step 2: THE MECHANISM
@@ -80,18 +90,20 @@ Draft three boxes:
 - **WHY IT WORKS WHERE OTHERS DON'T:** the one approach that lets the product deliver the value, tied to the problem's WHY: what blocked the current solutions, and how this approach gets past it. "Runs on the bank's own servers, so customer data never leaves" answers "policy keeps data off cloud AI".
 - **WHAT IT REPLACES:** the status quo alternatives it replaces, each with what it costs today, from the problem statement's STATUS QUO or the table's "Resorts to" cells.
 
-Then show the logic chain (on the page: the step's `chain` field, a numbered list under the boxes) as four lines, one each: (1) what the customer gets, with the delta, (2) what the product does to deliver it, (3) why the alternatives couldn't, (4) what it replaces. This is the spine of the statement.
+Then draft **the anatomy** (on the page: the step's `chain` field, a numbered list under the boxes): the six lines at the top of this file, written for this startup, one plain sentence each. Each line says one thing, with at most one number, in words a stranger can retell. Line 2 takes the plainest product noun the material supports; lines 3 and 4 come from step 1, lines 5 and 6 from the boxes above. Where a line still lacks its fact or number, write it around the gap with [X] and mark it NEEDED. A fact that sits on no line stays in the boxes: it is evidence, never statement material.
+
+The anatomy is the spine of the statement, and the founder's to judge. End the step on: "Is this the anatomy of your value proposition? Confirm it, or correct the line that's wrong." A correction changes the anatomy before step 3 starts.
 
 ## Step 3: the statement
 
-Steps 1 and 2 hold the logic and the evidence. This step is writing. Read the value proposition statements in `references/examples.md` first and write like them: plain, quick to grasp, the value before the mechanism.
+Steps 1 and 2 hold the evidence; the confirmed anatomy holds the logic. This step is writing: it translates the anatomy, one line per sentence or clause, in its order. Read `references/examples.md` first: the cohort pairs show drafts that packed the evidence together, next to the version written from their anatomy.
 
-Write **five versions**, each two or three sentences, under 80 words and as short as the meaning allows, built on the same logic: who gets what, by how much, how the product does it, and what it replaces. **Every version names the product in its first sentence, with a verb that says what it does for the customer, and never says "we": the product is introduced by its name;** most often the product is the first word, which reads fastest on a slide. Version 1 opens with the product and the value ("[Product] lets [customer] [value]"). Versions 2 to 5 are free in everything else: each finds a genuinely different way into the same logic. Recommend one and say why in one line.
+Write **five versions**, each three or four sentences, under 80 words and as short as the meaning allows. **Every version's first sentence holds lines 1 to 3 and nothing more: the product's name, what it is, and what it does for the buyer** ("[Name] is a digital agronomist that tells grain farmers when to sow and spray each field, and how much fertiliser it needs."), and never says "we". Lines 4 to 6 follow, each in its own sentence or clause; the versions differ in how they word and join them. A fact that sits on no line of the anatomy stays out of the statement. **Meet the word cap by cutting facts, never the words that make a fact readable.** Recommend one and say why in one line.
 
 Four things hold for every version:
-- **The first sentence is a hook:** the value for this customer, simple, grasped in one read.
+- **The first sentence is a hook:** what the product is and what it does for this customer, grasped in one read.
 - **Written for a stranger:** plain words and round numbers. The exact figures, units and ranges stay in the boxes and the sources.
-- **The mechanism is there:** how the product does it, in plain words, enough to make the value believable. Never cut it to fit the word count; cut something else.
+- **The mechanism is there:** the action the product performs, in plain words, enough to make the value believable. Never cut it to fit the word count; cut something else.
 - **Nothing that breaks the reading:** no feature lists, no marketing poetry, no source names, no GUESS or UNVERIFIED marks. Names that are part of the claim stay (the product, the regulation, the tool it replaces). Under the versions, list the sources: each claim or number, then its source and year and its mark, one line each; the founder's own material is named by where it lives (your ICP, your deck slide 4, your FROM–TO row 2), with no year. When a name that belongs in the claim is itself jargon to a stranger ("the MLC"), put the plain words first and the name after, if there is room: "the US body that collects streaming royalties for songs (the MLC)".
 
 Then run the checks VP1–VP7 on your pick and show each one's status:
@@ -129,7 +141,7 @@ The founder follows the exercise on a page, `mes/value-proposition.html`. The pa
 **At the opening,** before step 1, build the page once (`python3 <page folder>/build.py <mes folder> value-proposition`): with no step files yet it shows START, a one-screen explainer of the exercise. Show it as described in point 3 below and point to it in the opening message.
 
 Each time you show a step, and again when the founder's reply changes it:
-1. Write the step's JSON file in `mes/page/value-proposition/steps/` (`0-draft.json`, `1-value.json`, `2-mechanism.json`, `3-statement.json`, `4-check.json`), as `schema.md` describes: steps 1 and 2 use the `dimension` type (step 2 with `chain`), steps 0 and 3 the `statement` type, step 4 the `crosscheck` type with `statement` showing the value proposition as it now stands. The text is word for word what the founder reads.
+1. Write the step's JSON file in `mes/page/value-proposition/steps/` (`0-draft.json`, `1-value.json`, `2-mechanism.json`, `3-statement.json`, `4-check.json`), as `schema.md` describes: steps 1 and 2 use the `dimension` type (step 2 with `chain`, the six lines of the anatomy, and `chainTitle` "The anatomy"), steps 0 and 3 the `statement` type (step 3's `parts`: the anatomy as six one-bullet boxes, as `schema.md` describes), step 4 the `crosscheck` type with `statement` showing the value proposition as it now stands. The text is word for word what the founder reads.
 2. Build: `python3 <page folder>/build.py <path to the founder's mes folder> value-proposition`.
 3. The first time (at the opening), show `mes/value-proposition.html` in a preview pane if your environment has one. Otherwise give its full path as a `file://` link and say to refresh it after each step; if you can run the system's open command, open it for them. After that, say in one line that the page is updated.
 
@@ -185,7 +197,7 @@ Before you write anything the founder reads, read `references/writing-rules.md` 
 ## Files
 
 - `mes/value-proposition/working.md`: the progress line, "Waiting", every claim with its source and link, the searches run, the founder's corrections, "To check".
-- `mes/value-proposition/statement.md`: the approved statement with its sources, the five versions, the VALUE and MECHANISM boxes, the logic chain, the check results.
+- `mes/value-proposition/statement.md`: the approved statement with its sources, the five versions, the VALUE and MECHANISM boxes, the anatomy as confirmed, the check results.
 - `mes/startup.md`: the Value proposition section gets the approved statement, the date, the sharpening list and the link to `mes/value-proposition/`.
 - `mes/page/value-proposition/steps/*.json` and `mes/value-proposition.html`: the page.
 
@@ -198,7 +210,7 @@ Before you write anything the founder reads, read `references/writing-rules.md` 
 1. The customer is the problem statement's customer.
 2. Every delta is in the same unit as the problem's number, sourced or marked.
 3. The mechanism answers the problem's WHY, in plain words.
-4. From step 3 on: under 80 words, every sentence adding to the value logic, the value first, the mechanism there, no feature list, no source names or marks inside.
+4. From step 3 on: under 80 words, every sentence translating a line of the confirmed anatomy, the mechanism there, no feature list, no source names or marks inside.
 5. The step ends on its question, with nothing from the next step on screen.
 6. The step's page file is written and the page rebuilt.
 

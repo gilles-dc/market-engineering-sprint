@@ -37,11 +37,11 @@
     },
     {
       "name": "MECHANISM",
-      "line": "What the product does, why it works where others don't, what it replaces"
+      "line": "What the product does and why it beats the alternatives, then the anatomy of your value proposition for you to confirm"
     },
     {
       "name": "Statement",
-      "line": "Five versions, my pick, the checks"
+      "line": "Five versions written from your anatomy, my pick, the checks"
     },
     {
       "name": "Check",
@@ -68,7 +68,7 @@
   ],
   "example": {
     "label": "What good looks like",
-    "cap": "Well-known startups and past sprint teams. The product comes first, with what it does for the customer",
+    "cap": "Well-known startups and past sprint teams. Each opens with the product's name, what it is and what it does for the customer",
     "table": {
       "narrowFirst": true,
       "cols": [
@@ -78,31 +78,23 @@
       "rows": [
         [
           "Webflow",
-          "Webflow lets marketing teams build and change their own website in minutes, without a developer. Plug-and-play building blocks replace hand-written code."
+          "Webflow is a website builder that lets marketing teams build and change their own website in minutes, without a developer. Plug-and-play building blocks replace hand-written code."
         ],
         [
           "Robinhood",
-          "Robinhood lets anyone trade stocks with no fees and no minimum balance. Its app invests instantly and replaces the broker's commission."
+          "Robinhood is a stock-trading app that lets anyone trade with no fees and no minimum balance. It invests instantly and replaces the broker's commission."
         ],
         [
-          "Identity security, B2B",
-          "The startup lets mid-sized European banks and insurers stop resetting staff accounts by phone: each employee's key is rebuilt from an ordinary image on their phone or PC. Staff recover without calling anyone, cutting reset costs by about 80%."
+          "Quality-testing robot, B2B",
+          "[Name] is a robot that takes over quality testing from operators at automotive electronics plants in CEE: it pays for itself within a year and after that costs a seventh of the wages it replaces. Like an operator, it lifts each device out of its crate with both hands and places it correctly in the tester, even when the crate arrives slightly off. Built for this one job, it costs a quarter of a humanoid robot or a custom-built robot."
         ],
         [
-          "Compliance AI, B2B",
-          "The startup lets mid-sized European banks check business clients at up to a tenth of today's cost: its AI drafts each KYC file for an analyst to sign off, on the bank's own servers."
+          "Digital agronomist, B2B",
+          "[Name] is a digital agronomist that tells CEE grain farmers the right time to sow and spray each field, and how much fertiliser it needs. On a 1,000-hectare farm, that saves €20,000–40,000 a year in lost harvest and wasted fertiliser. It tracks each field's growth and the local weather, and messages the farmer on WhatsApp when it's time to act."
         ],
         [
-          "Music royalties, creators",
-          "The startup lets independent songwriters collect the royalties other societies hold for their songs. Each song is entered once and registered in over 100 countries, replacing an administrator's fifth of every royalty."
-        ],
-        [
-          "EV charging, B2B",
-          "The startup's software gets small installers running charging points in under five minutes. It is self-service, works with any charger brand and replaces a €20,000+ rollout."
-        ],
-        [
-          "Employee health, B2B",
-          "The startup cuts short-term sick leave by up to 20% with personal health mentors, adopted eight times more than wellness apps."
+          "Disability assistance network, B2B2C",
+          "[Name] is an assistance network that connects people with disabilities to the chains they rely on, from banks to pharmacies. Through the app, they announce their visit and the help they need, so staff trained by [Name] are ready for them the moment they arrive. Every chain that joins appears in an app people already use for their bank, pharmacy and town hall, so it reaches people its own app never could."
         ]
       ]
     }
@@ -110,12 +102,12 @@
   "roles": {
     "me": [
       "Turn your FROM–TO table into the value, with the numbers",
-      "Put the mechanism in plain words",
-      "Draft five versions and run the checks"
+      "Draft the anatomy: what your product is, what it does, the return, how it works, why it wins",
+      "Write five versions from it and run the checks"
     ],
     "you": [
       "Bring your own results: what customers saved or gained",
-      "Explain how the product works, in your words",
+      "Confirm the anatomy, or correct the line that's wrong",
       "Pick the version and approve it"
     ]
   },

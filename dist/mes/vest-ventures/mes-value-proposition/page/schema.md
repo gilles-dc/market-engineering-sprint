@@ -299,7 +299,7 @@ The WHY step is a `dimension` step with three boxes plus `chain`: the logic chai
 
 ## Value proposition steps
 
-Same types as Problem: steps 1 (VALUE) and 2 (MECHANISM) are `dimension` steps, step 2 with `chain` (the four-line logic chain); steps 0 and 3 are `statement` steps (step 3: `versions` (five), `pick`, `take`, `receipts`, `checks`); step 4 is `crosscheck`, with `statement` (`{"label": "Your value proposition after the checks", "text": "…", "receipts": ["…"]}`). Eyebrows: "Value proposition · 1 VALUE", "· 2 MECHANISM", "· 3 Statement", "· 4 Check".
+Same types as Problem: steps 1 (VALUE) and 2 (MECHANISM) are `dimension` steps, step 2 with `chain` (the anatomy: six lines, each starting with its name in bold, "**Name:** …", "**What it is:** …", "**What it does for the buyer:** …", "**The return:** …", "**The mechanism:** …", "**Why it beats the alternatives:** …") and `chainTitle` "The anatomy"; steps 0 and 3 are `statement` steps (step 3: `partsTitle` "The anatomy" and `parts` as six one-bullet boxes labelled with those six names, so the page draws them as a numbered list; `versions` (five), `pick`, `take`, `receipts`, `checks`); step 4 is `crosscheck`, with `statement` (`{"label": "Your value proposition after the checks", "text": "…", "receipts": ["…"]}`). Eyebrows: "Value proposition · 1 VALUE", "· 2 MECHANISM", "· 3 Statement", "· 4 Check".
 
 ## USP steps
 
